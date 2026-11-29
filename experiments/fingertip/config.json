@@ -1,0 +1,15 @@
+{
+  "methods": ["mem0", "omem"],
+  "subset": "data/fingertip_raw_300_nex26_random_20261127.json",
+  "python": ".fingertip-venv/Scripts/python.exe",
+  "model": "Nex-N2.6-W8A8",
+  "effort": "none",
+  "max_api_concurrency": 10,
+  "history_count": 20,
+  "answer_token_cap": null,
+  "preparation_token_cap": null,
+  "input_protocol": "official profile/time/scenario plus raw20 and native retrieved memory augmentation",
+  "memory_artifact_token_cap": null,
+  "optimization": "prefetch independent extraction, commit in chronological order",
+  "judge": "Qwen3.8-27B none, unchanged from current B guidance"
+}

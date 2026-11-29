@@ -12,6 +12,32 @@ ALTERNATE_NONE_ENDPOINTS={
  'Qwen3.8-27B':'https://cqhbod8bjjjbcoakk8pmeebgkaq9akcq.openapi-sj.sii.edu.cn/v1',
 }
 
+# A bounded, process-wide idle pool lets independent adapter worker threads
+# reuse TLS connections without sharing an active response or request.
+_idle_https={}
+_idle_lock=threading.Lock()
+
+def _acquire_https(url,timeout):
+ key=(url.hostname,url.port or 443); now=time.monotonic()
+ if os.getenv('PA_BENCH_REUSE_HTTPS')=='1':
+  with _idle_lock:
+   pool=_idle_https.setdefault(key,[])
+   while pool:
+    conn,returned=pool.pop()
+    if conn.sock is not None and now-returned<30:
+     conn.timeout=timeout;conn.sock.settimeout(timeout);return conn,True
+    conn.close()
+ return http.client.HTTPSConnection(*key,timeout=timeout),False
+
+def _release_https(url,conn,reusable):
+ if not reusable or conn.sock is None or os.getenv('PA_BENCH_REUSE_HTTPS')!='1':
+  conn.close();return
+ key=(url.hostname,url.port or 443)
+ with _idle_lock:
+  pool=_idle_https.setdefault(key,[])
+  if len(pool)<10:pool.append((conn,time.monotonic()))
+  else:conn.close()
+
 def request_model(effort):
  model=os.getenv('PA_BENCH_ALT_MODEL') if effort=='none' else None
  if model and model not in ALTERNATE_NONE_ENDPOINTS:raise ValueError('Unsupported alternate model')
@@ -60,7 +86,7 @@ def failure_diagnostic(row, status=None):
          'seconds_since_last_event':round(row['seconds']-row['last_event_seconds'],3) if 'seconds' in row and 'last_event_seconds' in row else None,
          'evidence':{k:row[k] for k in ('connect_seconds','request_seconds','headers_seconds','first_event_seconds',
                      'first_reasoning_seconds','first_answer_seconds','first_tool_seconds','last_event_seconds','last_output_seconds','seconds',
-                     'reasoning_chars','answer_chars','finish_reason','http_status','done_received','error','network_retries','network_wait_seconds') if k in row}}
+                     'reasoning_chars','answer_chars','finish_reason','http_status','done_received','error','network_retries','network_wait_seconds','timeout_kind','retry_after_seconds') if k in row}}
 
 
 def budget_trace(row, status=None):
@@ -75,10 +101,12 @@ def budget_trace(row, status=None):
          'reasoning_text_available':bool(row.get('reasoning'))}
 
 
-def _phase(prompt,effort,seconds,*,temperature=0,max_tokens=None,messages=None,tools=None,tool_choice=None,thinking_budget=None,on_progress=None,response_format=None):
+def _phase(prompt,effort,seconds,*,temperature=0,max_tokens=None,messages=None,tools=None,tool_choice=None,thinking_budget=None,on_progress=None,response_format=None,network_policy=None):
+ if network_policy:
+  seconds=min(seconds,network_policy['total_seconds']) if seconds is not None else network_policy['total_seconds']
  model=request_model(effort);alternate=model!=MODEL
- url=urlsplit(ALTERNATE_NONE_ENDPOINTS[model] if alternate else BASE);conn=http.client.HTTPSConnection(url.hostname,url.port or 443,timeout=seconds if seconds is not None else 120)
- start=time.monotonic();row={'effort':effort,'deadline_seconds':seconds,'answer':'','reasoning':'','done_received':False,'request_stage':'connect','request_sent':False};expired=threading.Event();sock=None
+ url=urlsplit(ALTERNATE_NONE_ENDPOINTS[model] if alternate else BASE);conn,reused=_acquire_https(url,seconds if seconds is not None else 120)
+ start=time.monotonic();row={'effort':effort,'deadline_seconds':seconds,'answer':'','reasoning':'','done_received':False,'request_stage':'connect','request_sent':False,'connection_reused':reused};expired=threading.Event();sock=None;response=None;reusable=False
  last_report=None
  def report(force=False):
   nonlocal last_report
@@ -97,9 +125,23 @@ def _phase(prompt,effort,seconds,*,temperature=0,max_tokens=None,messages=None,t
    sock.close()
  timer=threading.Timer(seconds,abort) if seconds is not None else None
  if timer:timer.daemon=True;timer.start()
+ stopped=threading.Event()
+ def watch_content():
+  while not stopped.wait(.05):
+   now=time.monotonic()-start
+   last=row.get('last_output_seconds')
+   limit=network_policy['idle_content_seconds'] if last is not None else network_policy['first_content_seconds']
+   if now-(last or 0)>=limit:
+    row['timeout_kind']='content_idle' if last is not None else 'first_content'
+    abort();return
+ watcher=threading.Thread(target=watch_content,daemon=True) if network_policy else None
+ if watcher:watcher.start()
  try:
   report(True)
-  conn.connect();sock=conn.sock;row['connected']=True;row['connect_seconds']=time.monotonic()-start
+  if network_policy and not reused:conn.timeout=network_policy['connect_seconds']
+  if not reused:conn.connect()
+  sock=conn.sock;row['connected']=True;row['connect_seconds']=time.monotonic()-start
+  if network_policy:sock.settimeout(network_policy['first_content_seconds'])
   if expired.is_set():raise TimeoutError()
   body={'model':MODEL,'reasoning_effort':effort,'temperature':temperature,'stream':True,'stream_options':{'include_usage':True},'messages':messages if messages is not None else [{'role':'user','content':prompt}]}
   if alternate:
@@ -113,6 +155,15 @@ def _phase(prompt,effort,seconds,*,temperature=0,max_tokens=None,messages=None,t
   row['request_sent']=True;row['request_seconds']=time.monotonic()-start;row['request_stage']='headers'
   report(True)
   response=conn.getresponse();row['http_status']=response.status;row['headers_seconds']=time.monotonic()-start
+  if network_policy:
+   from email.utils import parsedate_to_datetime
+   retry_after=response.getheader('Retry-After')
+   if retry_after:
+    try:row['retry_after_seconds']=max(0,float(retry_after))
+    except ValueError:
+     try:row['retry_after_seconds']=max(0,parsedate_to_datetime(retry_after).timestamp()-time.time())
+     except (ValueError,TypeError,OverflowError):pass
+   sock.settimeout(max(network_policy['first_content_seconds'],network_policy['idle_content_seconds']))
   if response.status!=200:raise RuntimeError('HTTP '+str(response.status))
   row['request_stage']='stream'
   report(True)
@@ -152,12 +203,20 @@ def _phase(prompt,effort,seconds,*,temperature=0,max_tokens=None,messages=None,t
     if not tc['id'] or not tc['function']['name'] or not isinstance(json.loads(tc['function']['arguments']),dict):raise ValueError('Invalid tool call')
   valid=(row.get('finish_reason')=='stop' and row['answer'].strip()) or (row.get('finish_reason')=='tool_calls' and row.get('tool_calls'))
   row['status']='deadline' if expired.is_set() else ('complete' if done and valid else 'incomplete')
+  # SSE [DONE] is not HTTP EOF. Drain the framed response before releasing
+  # the socket; never return partial, failed or connection-close responses.
+  if row['status']=='complete' and os.getenv('PA_BENCH_REUSE_HTTPS')=='1' and not response.will_close and conn.sock is not None:
+   try:
+    conn.sock.settimeout(2);response.read();reusable=response.isclosed() and not expired.is_set()
+   except (OSError,http.client.HTTPException):reusable=False
  except Exception as exc:
   row['status']='deadline' if expired.is_set() else type(exc).__name__
   row['error']=str(exc)
  finally:
-  if timer:timer.cancel()
-  conn.close()
+  stopped.set()
+  if watcher:watcher.join()
+  if timer:timer.cancel();timer.join()
+  _release_https(url,conn,reusable and not expired.is_set())
  if row['status']=='incomplete':
   row['incomplete_reason']='token_limit' if row.get('finish_reason')=='length' else ('missing_done' if not row['done_received'] else ('empty_final' if row.get('finish_reason')=='stop' else 'unexpected_finish_reason'))
  row['answer_chars']=len(row['answer']);row['reasoning_chars']=len(row['reasoning'])
@@ -170,6 +229,25 @@ def _finish_budget(row,start):
  return row
 
 def phase(prompt,effort,seconds,**options):
+ if os.getenv('PA_BENCH_RESILIENT')=='1':
+  from network_recovery import POLICY,transient
+  started=time.monotonic();attempts=[]
+  for attempt in range(POLICY['quick_retries']+1):
+   attempt_seconds=seconds
+   if attempt:
+    remaining=POLICY['quick_window_seconds']-(time.monotonic()-started)
+    attempt_seconds=min(seconds,remaining) if seconds is not None else remaining
+   row=_phase(prompt,effort,attempt_seconds,network_policy=POLICY,**options)
+   attempts.append(dict(row))
+   delay=(.5*(2**attempt))+__import__('random').uniform(0,.25)
+   delay=max(delay,row.get('retry_after_seconds',0))
+   # Empty streams and content timeouts yield to other tracks immediately.
+   if row['status']=='complete' or not transient(row) or row.get('timeout_kind') or row.get('incomplete_reason')=='missing_done' or time.monotonic()-started+delay>=POLICY['quick_window_seconds'] or attempt==POLICY['quick_retries']:break
+   time.sleep(delay)
+  if row['status']!='complete':row['diagnostic']=failure_diagnostic(row)
+  row['transport_attempts']=attempts
+  row['transport_wall_seconds']=time.monotonic()-started
+  return row
  # Only a failed pre-request connection is safe to retry without replaying generation.
  attempts=[]
  for delay in (2,4,8,16,32,None):

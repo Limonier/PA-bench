@@ -30,6 +30,7 @@ def task_budget(budget=None):
 
 def token_cost(calls):
     """Sum exact server usage, separately marking unavailable fields."""
+    calls = [a for c in calls if c.get('status')!='cached' for a in (c.get('transport_attempts') or [c])]
     rows = [c.get('usage') or c.get('phase',{}).get('usage') or {} for c in calls]
     fields = ('prompt_tokens','completion_tokens','reasoning_tokens','total_tokens')
     cost = {key:sum(u[key] for u in rows if isinstance(u.get(key),int)) for key in fields}
@@ -81,6 +82,7 @@ def _chat(messages, tools, tool_choice, temperature, max_tokens, budget, respons
         options['on_progress'] = budget.on_progress
     phases = [phase(None, budget.effort if budget is not None else PRIMARY_EFFORT, None, **options)]
     final = phases[-1]
+    phases = final.get('transport_attempts') or phases
     if budget is not None:
         budget.usage_rows.append({'usage':final.get('usage')})
     if not diagnostic and budget is not None:

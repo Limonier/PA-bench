@@ -151,6 +151,8 @@ class TaskModel:
         self.preparation_budget=TaskBudget(limit=None,effort=PREPARATION_EFFORT,on_progress=self.report)
         self.answer_budget=TaskBudget(limit=answer_limit,effort=answer_effort,on_progress=self.report)
         self.request=request; self.calls=[]; self.stage='setup'
+        self.preparation_checkpoint=None
+        self.checkpoint_index=0
     def report(self,detail=None):
         if self.progress:
             self.progress({'stage':self.stage,'call_index':len(self.calls),'reasoning_effort':self.budget.effort,**(detail or {})})
@@ -165,21 +167,40 @@ class TaskModel:
                 raise self.budget.failure
             row={'stage':self.stage,'reasoning_effort':self.budget.effort,'remaining_before':self.budget.remaining,'prompt_sha256':hashlib.sha256(json.dumps(messages,ensure_ascii=False).encode()).hexdigest()}
             self.calls.append(row)
+            checkpoint=None
+            if self.stage!='answer' and self.preparation_checkpoint is not None:
+                key=json.dumps([self.checkpoint_index,messages,temperature,kwargs],ensure_ascii=False,sort_keys=True)
+                self.checkpoint_index+=1
+                checkpoint=Path(self.preparation_checkpoint)/(hashlib.sha256(key.encode()).hexdigest()+'.json')
+                if checkpoint.exists():
+                    text=json.loads(checkpoint.read_text(encoding='utf8'))['response']
+                    row.update(status='cached',usage=None,seconds=0,remaining_after=self.budget.remaining)
+                    return text
             self.report({'status':'request_started'})
             t0=time.monotonic()
             try:
                 with task_budget(self.budget):
                     response=self.request(messages,temperature=temperature,**kwargs)
                 phases=response.get('nex_phases') or []
-                row.update(status='complete',usage=phases[-1].get('usage') if phases else response['usage'])
+                row.update(status='complete',usage=phases[-1].get('usage') if phases else response['usage'],connection_reused=bool(phases and phases[-1].get('connection_reused')),connect_seconds=phases[-1].get('connect_seconds') if phases else None)
+                if len(phases)>1:
+                    row['transport_attempts']=[{'status':p['status'],'seconds':p['seconds'],'usage':p.get('usage'),
+                        'diagnostic':__import__('timed_nex').failure_diagnostic(p)} for p in phases]
                 text=response['choices'][0]['message']['content']
                 if not isinstance(text,str) or not text.strip():
                     raise ValueError('Empty model content')
+                if checkpoint:
+                    checkpoint.parent.mkdir(parents=True,exist_ok=True)
+                    tmp=checkpoint.with_suffix('.tmp')
+                    tmp.write_text(json.dumps({'response':text},ensure_ascii=False),encoding='utf8')
+                    tmp.replace(checkpoint)
                 return text
             except NexDiagnosticStop as e:
                 p=e.phase_result
                 row.update(status=e.reason,usage=p.get('usage'),finish_reason=p.get('finish_reason'),
                            incomplete_reason=p.get('incomplete_reason'),observed_tokens=e.tokens,diagnostic=e.diagnostic)
+                row['transport_attempts']=[{'status':a['status'],'seconds':a['seconds'],'usage':a.get('usage'),
+                    'diagnostic':__import__('timed_nex').failure_diagnostic(a)} for a in p.get('transport_attempts',[])]
                 raise
             except Exception as e:
                 row.update(status='client_error',error=f'{type(e).__name__}: {str(e)[:200]}')
@@ -222,7 +243,7 @@ def backend_for(method,bench,model,storage):
     raise ValueError(method)
 
 
-def predict(bench,method,case,out,request=chat,make_backend=backend_for,answer_limit=TASK_TOKEN_BUDGET,answer_effort=PRIMARY_EFFORT,concise_reasoning=False):
+def predict(bench,method,case,out,request=chat,make_backend=backend_for,answer_limit=TASK_TOKEN_BUDGET,answer_effort=PRIMARY_EFFORT,concise_reasoning=False,resume_item=None):
     start=time.monotonic(); memory=None; context=''; digest=''
     live=out/'progress'/f"{case['id'].replace(':','_')}-{uuid.uuid4().hex}.json"
     live.parent.mkdir(parents=True,exist_ok=True)
@@ -246,7 +267,15 @@ def predict(bench,method,case,out,request=chat,make_backend=backend_for,answer_l
     if bench=='lamp2':item['gold']=case['gold']
     else:item.update(row_index=case['row_index'],legacy_id=case['legacy_id'],screenshot_count=0)
     try:
-        if method not in ('raw','no_history'):
+        reuse=bool(resume_item and resume_item.get('failure_stage')=='answer' and resume_item.get('prompt'))
+        if reuse:
+            for key in ('prompt','retrieved_memory','memory_empty','input_tokens_nex','memory_artifact',
+                        'additional_prompt_tokens_reference','raw20_prompt_tokens_reference','memory_tokens_reference',
+                        'memory_artifact_chars','answer_input_mode','raw_history_attached','memory_artifact_token_cap'):
+                if key in resume_item:item[key]=resume_item[key]
+            item['preparation_reused']=True
+            item['preparation_source_attempt']=resume_item.get('preparation_source_attempt',resume_item.get('attempt'))
+        if not reuse and method not in ('raw','no_history'):
             advance('memory_write')
             storage=out/'memory'/case['id'].replace(':','_')/uuid.uuid4().hex
             memory=make_backend(method,bench,model,storage)
@@ -260,7 +289,7 @@ def predict(bench,method,case,out,request=chat,make_backend=backend_for,answer_l
             if model.budget.failure: raise model.budget.failure
             item.update(memory_empty=not context.strip(),retrieved_memory=context)
         advance('prompt')
-        prompt,meta=prompt_for(bench,case,method,context,digest,concise_reasoning)
+        prompt,meta=(item['prompt'],{}) if reuse else prompt_for(bench,case,method,context,digest,concise_reasoning)
         item.update(meta,prompt=prompt)
         advance('answer')
         item['answer']=model([{'role':'user','content':prompt}],temperature=0).strip()

@@ -1,0 +1,31 @@
+{
+  "repository": "https://github.com/wonjunchoi23/pgmem",
+  "commit": "879a7a964f898c2f654977f871041bf20d09c7ca",
+  "source_sha256": {
+    "llm_module\\llm_client.py": "a102846ca5bb585403a1ed15941861bd46ccd2bc7de48f70829066dcfdda7d08",
+    "llm_module\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "personamem\\evaluation\\evaluation_basic.py": "909ce709bf8a7de409d2b168a6ce7bd1ccf49255c8b8e1c043cd22d102296ddf",
+    "personamem\\pgmem\\config_0.py": "b2d777db0041c406c1d5de6ad148337fb2a3b7d1e05f740d81b929b75cca708e",
+    "personamem\\pgmem\\context_cache.py": "4ef31dc91d1fb2074686fc6dfe048ed1cd4f99dc643246228cacb7713bf46100",
+    "personamem\\pgmem\\generator.py": "4fae3836bbf0178d23ebd04d297c4908f9ef8027447b0a7ff4ad8f12959803cc",
+    "personamem\\pgmem\\graphmem_module.py": "f83557ce717512d057cebd514394b44119326ecdcffda94a593564a31ab12ace",
+    "personamem\\pgmem\\graph_store.py": "2aacbff8d72e64bc6b684a0abc1fde9c92812a6200284954189b519eb2c7fe7e",
+    "personamem\\pgmem\\load_dataset.py": "9d2d4dd1622f840ee01c3cad244cdb640d68447867b16c718be64ea8209d389e",
+    "personamem\\pgmem\\retriever.py": "75b0adfb640682d2cdd619b00e9677cba2109e88e50d0a22109cd4b2e4ec938f",
+    "personamem\\pgmem\\run_experiment.py": "ae2fac6f1e3485103b243faae9373d01dba916f02b0c207a46e5ca818e436f5c",
+    "personamem\\pgmem\\updater.py": "de836de6d4d90c618472aea7a31dd9ed9221d571240c2add0fdd1f0b54f287fb",
+    "implexconv\\evaluation\\evaluation_basic.py": "504ebeeefa53f1a950699a272ebc4209b5667a133e60205f6bbba9f7e06d6cd6",
+    "implexconv\\evaluation\\evaluation_llm_judge.py": "95680283e5dc0f80d0353b9ed7feeb5a45ce0bd7f7d39374efab2fc72a0931e7",
+    "implexconv\\evaluation\\prompt.py": "ed777bd50d5259a2d1f744b419c78e4a115210f7dc7b75ecdd80e9d44e130063",
+    "implexconv\\pgmem\\config_0.py": "f8cbe22ee9c2cbecb8b06167f4110cf84d9a1ef9fd3274e4c68bca5a9d8185c0",
+    "implexconv\\pgmem\\context_cache.py": "4ef31dc91d1fb2074686fc6dfe048ed1cd4f99dc643246228cacb7713bf46100",
+    "implexconv\\pgmem\\generator.py": "da5c4bb868e0f1ea8ac7922024ed56126bcade99f862e6438b75713926648123",
+    "implexconv\\pgmem\\graphmem_module.py": "3c0aff2f484a20c25a1443b976fc48d400a07b612ac85c64fbe028bfd25e9f3a",
+    "implexconv\\pgmem\\graph_store.py": "2aacbff8d72e64bc6b684a0abc1fde9c92812a6200284954189b519eb2c7fe7e",
+    "implexconv\\pgmem\\load_dataset.py": "2e50e68b283e5f77889ac56c0806a578e9397b25ca62813b2713fbd87c5d0eb0",
+    "implexconv\\pgmem\\retriever.py": "e09d576482e1fdef256229a81807f4c3cceca693f6526d31eee3ad2591f8253b",
+    "implexconv\\pgmem\\run_experiment.py": "8ceea2886adfa13bda0269e0f4888a1250246c455a2d6eb0398c3ca6bc95da4e",
+    "implexconv\\pgmem\\updater.py": "bedc5ef35292ec420f5c09acd244fbe0632df8483a5f22a4311d4ade46de4384"
+  },
+  "algorithm_edits": false
+}

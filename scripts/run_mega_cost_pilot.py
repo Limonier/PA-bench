@@ -73,7 +73,7 @@ def trial(out,user,method,attempt,workers):
         row['answer_prompt_sha256']=hashlib.sha256(prompt.encode()).hexdigest()
         value=model([{'role':'user','content':prompt}],temperature=0).strip()
         row['answer']=value;advance('validation')
-        validation=subprocess.run([str(ROOT/'.mega-venv/Scripts/python.exe'),'-B','-c',"import json,sys;from mega import parse_prediction;x=json.load(sys.stdin);print(json.dumps(parse_prediction(x['answer'],x['survey'],{}),ensure_ascii=True))"],cwd=ROOT/'scripts',input=json.dumps({'answer':value,'survey':query},ensure_ascii=True),text=True,capture_output=True,check=True)
+        validation=subprocess.run([str(ROOT/'.mega-venv/Scripts/python.exe'),'-E','-X','utf8','-B','-c',"import json,sys;from mega import parse_prediction;x=json.load(sys.stdin);print(json.dumps(parse_prediction(x['answer'],x['survey'],{}),ensure_ascii=True))"],cwd=ROOT/'scripts',input=json.dumps({'answer':value,'survey':query},ensure_ascii=True),text=True,capture_output=True,check=True)
         row['prediction']=json.loads(validation.stdout);row['status']='complete'
     except Exception as exc:
         row.update(status='failed',failure_stage=stage,error_type=type(exc).__name__,error=str(exc)[:300])
@@ -91,10 +91,11 @@ def trial(out,user,method,attempt,workers):
 
 
 def main():
-    p=argparse.ArgumentParser();p.add_argument('--output',type=Path);p.add_argument('--check',action='store_true');p.add_argument('--workers',type=int,default=1);p.add_argument('--manifest',type=Path,default=MANIFEST);a=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument('--output',type=Path);p.add_argument('--check',action='store_true');p.add_argument('--workers',type=int,default=1);p.add_argument('--manifest',type=Path,default=MANIFEST);p.add_argument('--methods',nargs='+',choices=METHODS,default=METHODS);a=p.parse_args()
+    methods=tuple(dict.fromkeys(a.methods))
     if not 1<=a.workers<=10:p.error('--workers must be 1–10')
     manifest=json.loads(a.manifest.read_text(encoding='utf8')); users=manifest['users']
-    assert len(users) in (2,20,100) and len({u['id'] for u in users})==len(users) and all(len(u['history'])==60 and u['prompt_template'].count('__FROZEN_PERSONA__')==1 for u in users)
+    assert len(users) in (2,20,98,100) and len({u['id'] for u in users})==len(users) and all(len(u['history'])==60 and u['prompt_template'].count('__FROZEN_PERSONA__')==1 for u in users)
     if a.check:
         for u in users:
             ev=input_text(dict(u['history']));prompt=u['prompt_template'].replace('__FROZEN_PERSONA__',ev,1)
@@ -102,7 +103,7 @@ def main():
         return
     if request_model('none')!='Nex-N2.6-W8A8':raise ValueError('This pilot requires Nex 2.6 none')
     out=a.output;out.mkdir(parents=True,exist_ok=True)
-    cfg={'model':request_model('none'),'effort':'none','temperature':0,'history_count':60,'retrieval_budget':None,'answer_cap':None,'manifest_sha256':sha(a.manifest),'methods':list(METHODS),'bm25_top_k':8,'workers':a.workers}
+    cfg={'model':request_model('none'),'effort':'none','temperature':0,'history_count':60,'retrieval_budget':None,'answer_cap':None,'manifest_sha256':sha(a.manifest),'methods':list(methods),'bm25_top_k':8,'workers':a.workers}
     config=out/'config.json'
     if config.exists():
         old_config=json.loads(config.read_text(encoding='utf8'))
@@ -117,11 +118,12 @@ def main():
     # both shared encoders before worker threads begin to construct memory.
     if a.workers>1:
         started=time.monotonic()
-        encoder('pgmem');encoder('mem0')
+        for method in ('pgmem','mem0'):
+            if method in methods:encoder(method)
         append(out/'execution_sessions.jsonl',{'time':time.time(),'workers':a.workers,'shared_encoder_initialization_seconds':time.monotonic()-started})
     for _ in range(2):
         pending=[]
-        for method in METHODS:
+        for method in methods:
             for user in users:
                 old=prior.get((method,user['id']))
                 if old and old['status']=='complete':continue
@@ -131,9 +133,9 @@ def main():
         with ThreadPoolExecutor(max_workers=a.workers) as pool:
             jobs={pool.submit(trial,out,u,m,n,a.workers):(m,u['id']) for m,u,n in pending}
             for future in as_completed(jobs):prior[jobs[future]]=future.result()
-    summary={m:[{k:r[k] for k in ('id','status','stage_seconds','stage_costs','seconds')} for (method,_),r in prior.items() if method==m] for m in METHODS}
+    summary={m:[{k:r[k] for k in ('id','status','stage_seconds','stage_costs','seconds')} for (method,_),r in prior.items() if method==m] for m in methods}
     (out/'summary.json').write_text(json.dumps(summary,indent=2),encoding='utf8')
-    print('PILOT_FINISHED',sum(r['status']=='complete' for r in prior.values()),'of',len(METHODS)*len(users),flush=True)
+    print('PILOT_FINISHED',sum(r['status']=='complete' for (method,_),r in prior.items() if method in methods),'of',len(methods)*len(users),flush=True)
 
 
 if __name__=='__main__':main()
