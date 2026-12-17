@@ -1,0 +1,115 @@
+{
+  "users": 50,
+  "dimensions": [
+    "QID35#I actively avoid acquiring excess possessions",
+    "QID35#I am drawn to visually sparse environments",
+    "QID35#I am mindful of what I own",
+    "QID35#I avoid accumulating lots of stuff",
+    "QID35#I keep the aesthetic in my home very sparse",
+    "QID35#I prefer leaving spaces visually empty over filling them",
+    "QID35#I prefer simplicity in design",
+    "QID35#I restrict the number of things I own",
+    "QID35#It is important to me to be thoughtful about what I choose to own",
+    "QID35#My belongings are mindfully selected",
+    "QID35#The selection of things I own has been carefully curated",
+    "QID35#\u201cLess is more\u201d when it comes to owning things"
+  ],
+  "selected": [
+    "QID35#I am drawn to visually sparse environments",
+    "QID35#I keep the aesthetic in my home very sparse",
+    "QID35#I prefer leaving spaces visually empty over filling them",
+    "QID35#I prefer simplicity in design"
+  ],
+  "random": [
+    "QID35#I actively avoid acquiring excess possessions",
+    "QID35#I am mindful of what I own",
+    "QID35#I avoid accumulating lots of stuff",
+    "QID35#I prefer simplicity in design"
+  ],
+  "summary": {
+    "cached_BM25": {
+      "mae_delta_ci": [
+        -1.18,
+        -0.12
+      ],
+      "hits": 7,
+      "mae": 2.34,
+      "fixed": 4,
+      "broken": 7,
+      "selected_minus_arm_ci": [
+        -0.18,
+        0.06
+      ]
+    },
+    "raw_calibrated": {
+      "mae_delta_ci": [
+        -0.6,
+        0.04
+      ],
+      "hits": 6,
+      "mae": 1.96,
+      "fixed": 3,
+      "broken": 5,
+      "selected_minus_arm_ci": [
+        -0.16,
+        0.06
+      ]
+    },
+    "all_facets": {
+      "mae_delta_ci": [
+        -0.32,
+        0.02
+      ],
+      "hits": 4,
+      "mae": 1.84,
+      "fixed": 1,
+      "broken": 1,
+      "selected_minus_arm_ci": [
+        -0.06,
+        0.06
+      ]
+    },
+    "random_equal_size": {
+      "mae_delta_ci": [
+        -0.52,
+        -0.12
+      ],
+      "hits": 3,
+      "mae": 2.0,
+      "fixed": 2,
+      "broken": 1,
+      "selected_minus_arm_ci": [
+        -0.04,
+        0.08
+      ]
+    },
+    "selected": {
+      "mae_delta_ci": [
+        0.0,
+        0.0
+      ],
+      "hits": 4,
+      "mae": 1.68,
+      "fixed": 0,
+      "broken": 0,
+      "selected_minus_arm_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "donor_selected": {
+      "mae_delta_ci": [
+        -1.08,
+        -0.16
+      ],
+      "hits": 6,
+      "mae": 2.3,
+      "fixed": 4,
+      "broken": 6,
+      "selected_minus_arm_ci": [
+        -0.16,
+        0.08
+      ]
+    }
+  }
+}

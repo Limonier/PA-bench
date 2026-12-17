@@ -1,0 +1,40 @@
+id,user,stratum,qid,gold,n_selected,selected_fact_indexes,raw,profile_prefix,semantic,gate,semantic_matched,raw_tokens,profile_prefix_tokens,semantic_tokens,gate_tokens,semantic_matched_tokens
+repeat-005,1108,repeat,QID36#I prefer simplicity in design.,3,2,"105,70",1,1,1,1,1,0,96,96,50,50
+repeat-069,1477,repeat,QID36#I prefer simplicity in design.,3,2,"105,58",1,1,0,0,0,0,96,96,33,33
+repeat-087,522,repeat,QID36#The selection of things I own has been carefully curated.,4,2,"109,101",0,0,0,0,0,0,96,96,41,41
+repeat-093,1401,repeat,QID36#The selection of things I own has been carefully curated.,3,2,"76,314",0,0,0,0,0,0,96,96,96,96
+repeat-015,1143,repeat,QID36#I restrict the number of things I own.,1,2,"101,108",0,0,0,0,0,0,96,96,43,43
+repeat-007,3,repeat,QID36#I restrict the number of things I own.,2,2,"101,100",0,0,0,0,0,0,96,96,39,39
+repeat-045,1225,repeat,QID36#I avoid accumulating lots of stuff.,4,2,"110,115",0,0,0,0,0,0,96,96,50,50
+repeat-097,638,repeat,QID36#I avoid accumulating lots of stuff.,5,2,"100,281",0,0,0,0,0,0,96,96,52,52
+repeat-011,834,repeat,"QID36#""Less is more"" when it comes to owning things.",6,2,"102,307",0,1,1,0,4,0,96,96,51,51
+repeat-061,1729,repeat,"QID36#""Less is more"" when it comes to owning things.",6,2,"102,126",1,0,0,0,0,0,96,96,51,51
+repeat-035,1688,repeat,QID36#I keep the aesthetic in my home very sparse.,0,2,"106,105",0,0,0,0,0,0,96,96,39,39
+repeat-013,534,repeat,QID36#I keep the aesthetic in my home very sparse.,4,2,"106,128",0,0,0,0,0,0,96,96,46,46
+repeat-075,296,repeat,QID36#I am drawn to visually sparse environments.,5,2,"104,101",0,0,0,0,0,0,96,96,39,39
+repeat-017,1641,repeat,QID36#I am drawn to visually sparse environments.,2,2,"104,137",0,0,0,0,0,0,96,96,45,45
+repeat-077,821,repeat,QID36#I am mindful of what I own.,5,2,"108,313",0,0,0,0,0,0,96,96,52,52
+repeat-039,494,repeat,QID36#I am mindful of what I own.,5,2,"108,67",0,0,0,0,0,0,96,96,46,46
+repeat-043,1322,repeat,QID36#It is important to me to be thoughtful about what I choose to own.,5,2,"110,302",0,0,0,0,0,0,96,96,47,47
+repeat-031,995,repeat,QID36#It is important to me to be thoughtful about what I choose to own.,4,2,"110,244",0,0,0,0,0,0,96,96,52,52
+repeat-041,604,repeat,QID36#My belongings are mindfully selected.,4,2,"111,75",0,0,0,0,0,0,96,96,49,49
+repeat-099,569,repeat,QID36#My belongings are mindfully selected.,5,2,"111,102",0,0,0,0,0,0,96,96,43,43
+repeat-071,1089,repeat,QID36#I actively avoid acquiring excess possessions.,1,2,"103,244",0,1,0,4,0,0,96,96,44,44
+novel-135,706,novel,QID573,1,0,,0,0,1,0,0,0,96,96,0,0
+novel-109,230,novel,QID573,2,0,,0,0,0,0,0,0,96,96,0,0
+novel-112,1115,novel,QID577,1,0,,0,0,0,0,0,0,96,96,0,0
+novel-138,1043,novel,QID577,2,0,,0,0,0,0,0,0,96,96,0,0
+novel-145,81,novel,QID561,1,0,,0,0,0,0,0,0,96,96,0,0
+novel-133,1862,novel,QID561,1,0,,0,0,1,0,0,0,96,96,0,0
+novel-149,154,novel,QID571,1,0,,1,1,1,1,1,0,96,96,0,0
+novel-132,260,novel,QID571,2,0,,1,1,1,1,1,0,96,96,0,0
+novel-125,799,novel,QID579,2,0,,0,0,0,0,0,0,96,96,0,0
+novel-119,257,novel,QID579,0,0,,0,0,0,0,0,0,96,96,0,0
+novel-117,1122,novel,QID565,1,0,,0,0,0,0,0,0,96,96,0,0
+novel-127,1520,novel,QID565,2,0,,0,0,0,0,0,0,96,96,0,0
+novel-111,1234,novel,QID557,0,0,,1,1,1,1,1,0,96,96,0,0
+novel-116,306,novel,QID557,1,0,,1,0,1,1,1,0,96,96,0,0
+novel-137,35,novel,QID567,1,0,,0,0,0,0,0,0,96,96,0,0
+novel-122,505,novel,QID567,2,0,,0,0,0,0,0,0,96,96,0,0
+novel-118,411,novel,QID559,1,0,,0,0,0,0,0,0,96,96,0,0
+novel-143,650,novel,QID559,1,0,,0,0,0,0,0,0,96,96,0,0

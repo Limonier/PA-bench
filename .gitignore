@@ -13,3 +13,37 @@ results/
 *.local.*
 __pycache__/
 upstream/
+
+# 模型凭据总表：只保留在本地，禁止提交
+LLM_used.md
+LLM_used*
+
+# 运行缓存
+.pytest_cache/
+.ipynb_checkpoints/
+.mypy_cache/
+.ruff_cache/
+*.pyc
+*.pyo
+
+# 实验运行结果：按包内约定，结果不随代码提交
+experiments/*/runs/
+experiments/*/results/
+experiments/*/outputs/
+experiments/*/.cross-encoder/
+experiments/*/.ranking-deps/
+pgmem_eval/runs/
+pgmem_eval/cache/
+pgmem_eval/data/*
+!pgmem_eval/data/download_receipt.json
+pgmem_eval/SYNC_MARKER_LOCAL.txt
+mega_wave_mem0_100/history_candidates.json
+mega_wave_mem0_dynamic/histories.json
+
+# 大型模型/二进制产物
+*.safetensors
+*.dll
+*.npy
+*.npz
+*.joblib
+*.pkl

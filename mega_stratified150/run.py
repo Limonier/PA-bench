@@ -83,17 +83,56 @@ def dns_failed(path):
     row=json.loads(path.read_text(encoding='utf8'))
     return row.get('status')=='failed' and row.get('error')=='gaierror'
 
+def is_network_failure(row):
+    if row.get('status')!='failed' or row.get('stage','answer') not in ('answer','construct'):
+        return False
+    error=row.get('error','')
+    if error=='TimeoutError':
+        return False  # preserve the separately specified 300-second abandonment policy
+    if error.startswith('SSL') or error in {
+        'gaierror','herror','ConnectionError','ConnectionRefusedError','ConnectionResetError',
+        'ConnectionAbortedError','BrokenPipeError','RemoteDisconnected','IncompleteRead',
+        'BadStatusLine','CannotSendRequest','ResponseNotReady','NetworkError'
+    }:
+        return True
+    timing=row.get('timing') or {}
+    if error=='OSError' and timing.get('stage') in ('connect','submit','headers','stream'):
+        return True
+    # A transient gateway failure is also retryable; permanent HTTP errors are not.
+    return error=='RuntimeError' and timing.get('http_status') in (429,502,503,504)
+
+def network_failed(path):
+    return path.exists() and is_network_failure(json.loads(path.read_text(encoding='utf8')))
+
 def retryable_failed(path):
     if not path.exists():return False
     row=json.loads(path.read_text(encoding='utf8'))
     if row.get('status')!='failed':return False
-    if row.get('error')=='gaierror':return True
+    if is_network_failure(row):return True
     return (row.get('error')=='TimeoutError' and row.get('stage','answer') in ('answer','construct')
             and row.get('idle_seconds',60)<300 and 'no token' in row.get('detail',''))
 
-def answer(t,evidence,method,retry_dns=False):
+def needs_run(path,retry_dns=False,retry_final=False):
+    if not path.exists():return True
+    if retry_final:
+        return json.loads(path.read_text(encoding='utf8')).get('status')=='failed'
+    return retry_dns and retryable_failed(path)
+
+def parse_option(result,options):
+    """Accept a bare index or an unambiguous index plus its exact option label."""
+    text=result.strip()
+    if re.fullmatch(r'\d+',text):
+        index=int(text)
+        if 1<=index<=len(options):return index-1
+    match=re.fullmatch(r'(\d+)[.)]\s*(.+)',text)
+    if match:
+        index=int(match[1])
+        if 1<=index<=len(options) and match[2].strip()==options[index-1].strip():return index-1
+    raise ValueError('invalid option')
+
+def answer(t,evidence,method,retry_dns=False,retry_final=False):
     path=OUT/'predictions'/method/(t['id']+'.json')
-    if path.exists() and not (retry_dns and retryable_failed(path)):return
+    if not needs_run(path,retry_dns,retry_final):return
     q=t['question']; options=q['options']
     query=q['text']+'\nOptions:\n'+'\n'.join(f'{i+1}. {x}' for i,x in enumerate(options))
     prompt='Predict the actual option this individual would choose, using their supplied previous questionnaire answers if useful. Output only the 1-based integer option number.\nPERSONAL HISTORY:\n'+evidence+'\nQUESTION:\n'+query
@@ -103,15 +142,14 @@ def answer(t,evidence,method,retry_dns=False):
     try:
         result=call(prompt,'medium',t['user'],method,'answer')
         row['answer']=result
-        if not re.fullmatch(r'\s*\d+\s*',result) or not 1<=int(result)<=len(options):raise ValueError('invalid option')
-        row.update(status='complete',prediction=int(result)-1)
+        row.update(status='complete',prediction=parse_option(result,options))
     except Exception as e:
-        row.update(status='failed',error=type(e).__name__,detail=str(e)[:200])
+        row.update(status='failed',error=type(e).__name__,detail=str(e)[:200],timing=getattr(e,'timing',None))
     save(path,row)
     print(method,t['id'],row['status'],flush=True)
 
-def job(method,user,targets,history,encoder,retry_dns=False):
-    targets=[t for t in targets if not (p:=OUT/'predictions'/method/(t['id']+'.json')).exists() or (retry_dns and retryable_failed(p))]
+def job(method,user,targets,history,encoder,retry_dns=False,retry_final=False):
+    targets=[t for t in targets if needs_run(OUT/'predictions'/method/(t['id']+'.json'),retry_dns,retry_final)]
     if not targets:return
     profile=None
     if method in ('mem0','omem'):
@@ -122,6 +160,13 @@ def job(method,user,targets,history,encoder,retry_dns=False):
                 trace=OUT/'memory_traces'/method/(user+'.json')
                 stages=json.loads(trace.read_text(encoding='utf8')) if trace.exists() else []
                 cached={s['prompt_sha256']:s['response'] for s in stages}
+                if retry_final and stages:
+                    # A prior model response may have been saved before schema
+                    # validation failed. Keep it for audit, but regenerate it.
+                    prior=[json.loads(p.read_text(encoding='utf8')) for t in targets
+                           if (p:=OUT/'predictions'/method/(t['id']+'.json')).exists()]
+                    if any(r.get('stage')=='construct' and r.get('error')=='ValueError' for r in prior):
+                        cached.pop(stages[-1]['prompt_sha256'],None)
                 def construct(prompt):
                     key=hashlib.sha256(prompt.encode()).hexdigest()
                     if key in cached:return cached[key]
@@ -134,17 +179,20 @@ def job(method,user,targets,history,encoder,retry_dns=False):
         except Exception as e:
             for t in targets:
                 p=OUT/'predictions'/method/(t['id']+'.json')
-                if not p.exists() or (retry_dns and retryable_failed(p)):save(p,dict(id=t['id'],user=user,stratum=t['stratum'],method=method,status='failed',stage='construct',idle_seconds=IDLE_SECONDS,error=type(e).__name__,detail=str(e)[:200]))
+                if needs_run(p,retry_dns,retry_final):save(p,dict(id=t['id'],user=user,stratum=t['stratum'],method=method,status='failed',stage='construct',idle_seconds=IDLE_SECONDS,error=type(e).__name__,detail=str(e)[:200],timing=getattr(e,'timing',None)))
             print(method,user,'construct failed',type(e).__name__,flush=True)
             return
     for t in targets:
         try:
             q=t['question']; query=q['text']+'\n'+dumps(q['options'])
+            prior_path=OUT/'predictions'/method/(t['id']+'.json')
+            prior=json.loads(prior_path.read_text(encoding='utf8')) if prior_path.exists() else {}
             if method=='empty':ev='[No personal history]'
             elif method=='raw':ev='\n'.join(map(record_text,history))
             elif method=='bm25':ev='\n'.join(map(record_text,lexical(history,query)))
+            elif retry_final and 'retrieved_evidence' in prior:ev=dumps(prior['retrieved_evidence'])
             else:ev=retrieve(method,profile,history,query,encoder.rank,lambda h,q,k:lexical(h,q,k,rare=True))
-            answer(t,ev,method,retry_dns=retry_dns)
+            answer(t,ev,method,retry_dns=retry_dns,retry_final=retry_final)
         except Exception as e:
             save(OUT/'predictions'/method/(t['id']+'.json'),dict(id=t['id'],user=user,stratum=t['stratum'],method=method,status='failed',stage='retrieve',idle_seconds=IDLE_SECONDS,error=type(e).__name__,detail=str(e)[:200]))
 

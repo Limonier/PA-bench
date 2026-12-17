@@ -1,0 +1,79 @@
+{
+  "package": "pgmem_eval",
+  "revision": "v1",
+  "purpose": "PGMem component attribution on CPU-runnable, evidence-annotated benches",
+  "benches": {
+    "primary": "longmemeval",
+    "secondary": "locomo",
+    "longmemeval_files": ["longmemeval_s_cleaned.json"],
+    "locomo_files": ["locomo10.json"]
+  },
+  "scale": {
+    "longmemeval": {
+      "n_questions": 120,
+      "strata": {
+        "knowledge-update": 30,
+        "multi-session": 20,
+        "temporal-reasoning": 20,
+        "single-session-preference": 15,
+        "single-session-user": 15,
+        "single-session-assistant": 10,
+        "abstention": 10
+      },
+      "max_sessions_per_question": 12,
+      "note": "12 sessions keeps 2-6 evidence sessions plus filler distractors; native S uses ~40 and is unaffordable on CPU"
+    },
+    "locomo": {
+      "samples": "all",
+      "note": "10 conversations kept whole; per-sample session cap not applied"
+    }
+  },
+  "models": {
+    "builder": {
+      "role": "graph construction (state/episode/trait extraction + relation judging)",
+      "model": "Qwen3.8-27B",
+      "endpoint": "https://cqhbod8bjjjbcoakk8pmeebgkaq9akcq.openapi-sj.sii.edu.cn/v1",
+      "thinking": false,
+      "temperature": 0,
+      "max_tokens": 2048,
+      "workers": 8
+    },
+    "answerer": {
+      "role": "final answer generation for end-to-end scoring",
+      "model": "Nex-N2.6-W8A8",
+      "endpoint": "https://8bjahbmodog5ce5kj99k8koqm9hcg9kc.openapi-sj.sii.edu.cn/v1",
+      "reasoning_effort": "medium",
+      "temperature": 0,
+      "max_tokens": 4096,
+      "workers": 4
+    }
+  },
+  "pgmem": {
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "spacy_model": "en_core_web_sm",
+    "time_per_conv_id_hours": 24,
+    "time_per_turn_minutes": 10,
+    "chunk_factor": 1,
+    "seed": 20261201
+  },
+  "retrieval_ablation": {
+    "budgets": [12, 24],
+    "variants": [
+      "full",
+      "no_expansion",
+      "no_persona_level",
+      "no_event_level",
+      "no_support",
+      "no_contradict",
+      "no_shift",
+      "seed_only_no_aps",
+      "lambda_0.0",
+      "lambda_0.25",
+      "lambda_1.0",
+      "hop_1",
+      "budget_0.5x"
+    ],
+    "note": "13 variants; all applied to ONE built graph at retrieval time, so the marginal cost is one retrieval. no_persona_level/no_event_level prune node types rather than rebuilding - exact for retrieval, not for construction cost (see README 7.1)"
+  },
+  "credentials": "never stored here; read from PGMEM_EVAL_BUILDER_KEY / PGMEM_EVAL_ANSWERER_KEY (fallback SII_API_KEY, PA_BENCH_ALT_KEY)"
+}

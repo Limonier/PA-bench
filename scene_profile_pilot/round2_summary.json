@@ -1,0 +1,131 @@
+{
+  "all": {
+    "n": 39,
+    "users": 39,
+    "qids": 20,
+    "abstained": 18,
+    "arms": {
+      "raw": {
+        "hits": 4,
+        "changed_vs_raw": 0,
+        "fixed_vs_raw": 0,
+        "broken_vs_raw": 0,
+        "mean_profile_tokens": 0
+      },
+      "profile_prefix": {
+        "hits": 4,
+        "changed_vs_raw": 4,
+        "fixed_vs_raw": 1,
+        "broken_vs_raw": 1,
+        "mean_profile_tokens": 96
+      },
+      "semantic": {
+        "hits": 6,
+        "changed_vs_raw": 5,
+        "fixed_vs_raw": 2,
+        "broken_vs_raw": 0,
+        "mean_profile_tokens": 96
+      },
+      "gate": {
+        "hits": 4,
+        "changed_vs_raw": 3,
+        "fixed_vs_raw": 0,
+        "broken_vs_raw": 0,
+        "mean_profile_tokens": 25.85
+      },
+      "semantic_matched": {
+        "hits": 4,
+        "changed_vs_raw": 3,
+        "fixed_vs_raw": 0,
+        "broken_vs_raw": 0,
+        "mean_profile_tokens": 25.85
+      }
+    }
+  },
+  "repeat": {
+    "n": 21,
+    "users": 21,
+    "qids": 11,
+    "abstained": 0,
+    "arms": {
+      "raw": {
+        "hits": 1,
+        "changed_vs_raw": 0,
+        "fixed_vs_raw": 0,
+        "broken_vs_raw": 0,
+        "mean_profile_tokens": 0
+      },
+      "profile_prefix": {
+        "hits": 2,
+        "changed_vs_raw": 3,
+        "fixed_vs_raw": 1,
+        "broken_vs_raw": 0,
+        "mean_profile_tokens": 96
+      },
+      "semantic": {
+        "hits": 1,
+        "changed_vs_raw": 3,
+        "fixed_vs_raw": 0,
+        "broken_vs_raw": 0,
+        "mean_profile_tokens": 96
+      },
+      "gate": {
+        "hits": 1,
+        "changed_vs_raw": 3,
+        "fixed_vs_raw": 0,
+        "broken_vs_raw": 0,
+        "mean_profile_tokens": 48
+      },
+      "semantic_matched": {
+        "hits": 1,
+        "changed_vs_raw": 3,
+        "fixed_vs_raw": 0,
+        "broken_vs_raw": 0,
+        "mean_profile_tokens": 48
+      }
+    }
+  },
+  "novel": {
+    "n": 18,
+    "users": 18,
+    "qids": 9,
+    "abstained": 18,
+    "arms": {
+      "raw": {
+        "hits": 3,
+        "changed_vs_raw": 0,
+        "fixed_vs_raw": 0,
+        "broken_vs_raw": 0,
+        "mean_profile_tokens": 0
+      },
+      "profile_prefix": {
+        "hits": 2,
+        "changed_vs_raw": 1,
+        "fixed_vs_raw": 0,
+        "broken_vs_raw": 1,
+        "mean_profile_tokens": 96
+      },
+      "semantic": {
+        "hits": 5,
+        "changed_vs_raw": 2,
+        "fixed_vs_raw": 2,
+        "broken_vs_raw": 0,
+        "mean_profile_tokens": 96
+      },
+      "gate": {
+        "hits": 3,
+        "changed_vs_raw": 0,
+        "fixed_vs_raw": 0,
+        "broken_vs_raw": 0,
+        "mean_profile_tokens": 0
+      },
+      "semantic_matched": {
+        "hits": 3,
+        "changed_vs_raw": 0,
+        "fixed_vs_raw": 0,
+        "broken_vs_raw": 0,
+        "mean_profile_tokens": 0
+      }
+    }
+  }
+}

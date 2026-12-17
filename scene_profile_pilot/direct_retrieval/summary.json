@@ -1,0 +1,21 @@
+{
+  "5": {
+    "bm25": 0,
+    "lm": 0,
+    "fixed": 0,
+    "broken": 0,
+    "mean_overlap": 0
+  },
+  "25": {
+    "bm25": 0,
+    "lm": 0,
+    "fixed": 0,
+    "broken": 0,
+    "mean_overlap": 3
+  },
+  "seconds_per_query": {
+    "bm25_seconds": 0.00985023332759738,
+    "selector_seconds": 140.93049610000648
+  },
+  "users": 4
+}

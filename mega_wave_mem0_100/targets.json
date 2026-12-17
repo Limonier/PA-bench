@@ -1,0 +1,1955 @@
+{
+  "protocol": "wave-mem0-100-v1",
+  "targets": [
+    {
+      "id": "stable-001",
+      "user": "8",
+      "family": "purchase",
+      "stratum": "stable",
+      "question": {
+        "qid": "QID9_40",
+        "name": "",
+        "text": "Please consider the following product category: Refrigerated Deli Meats. Suppose you are in a grocery store, and you see the following product in that category: Goya Cooked Ham 16 oz. The product is priced at: $35.99. Would you or would you not purchase this product?",
+        "options": [
+          "Yes, I would purchase the product",
+          "No, I would not purchase the product"
+        ]
+      },
+      "early": 1,
+      "late": 1
+    },
+    {
+      "id": "changed-002",
+      "user": "8",
+      "family": "purchase",
+      "stratum": "changed",
+      "question": {
+        "qid": "QID9_3",
+        "name": "",
+        "text": "Please consider the following product category: Frozen Novelties. Suppose you are in a grocery store, and you see the following product in that category: Pop-Ice Assorted Fruit Freezer Ice Pops, Gluten-Free Snack, 1.5 oz, 80 Count Fruit Pops. The product is priced at: $3.70. Would you or would you not purchase this product?",
+        "options": [
+          "Yes, I would purchase the product",
+          "No, I would not purchase the product"
+        ]
+      },
+      "early": 0,
+      "late": 1
+    },
+    {
+      "id": "stable-003",
+      "user": "989",
+      "family": "purchase",
+      "stratum": "stable",
+      "question": {
+        "qid": "QID9_5",
+        "name": "",
+        "text": "Please consider the following product category: Dairy Products. Suppose you are in a grocery store, and you see the following product in that category: Land O Lakes Salted Stick Butter, 16 oz, 4 Sticks. The product is priced at: $9.50. Would you or would you not purchase this product?",
+        "options": [
+          "Yes, I would purchase the product",
+          "No, I would not purchase the product"
+        ]
+      },
+      "early": 1,
+      "late": 1
+    },
+    {
+      "id": "changed-004",
+      "user": "989",
+      "family": "purchase",
+      "stratum": "changed",
+      "question": {
+        "qid": "QID9_18",
+        "name": "",
+        "text": "Please consider the following product category: Refrigerated Deli Meats. Suppose you are in a grocery store, and you see the following product in that category: Goya Cooked Ham 16 oz. The product is priced at: $23.99. Would you or would you not purchase this product?",
+        "options": [
+          "Yes, I would purchase the product",
+          "No, I would not purchase the product"
+        ]
+      },
+      "early": 0,
+      "late": 1
+    },
+    {
+      "id": "stable-005",
+      "user": "875",
+      "family": "purchase",
+      "stratum": "stable",
+      "question": {
+        "qid": "QID9_29",
+        "name": "",
+        "text": "Please consider the following product category: Candy - Non-Chocolate. Suppose you are in a grocery store, and you see the following product in that category: HARIBO Goldbears Original Gummy Bears, 28.8oz Stand Up Bag. The product is priced at: $10.37. Would you or would you not purchase this product?",
+        "options": [
+          "Yes, I would purchase the product",
+          "No, I would not purchase the product"
+        ]
+      },
+      "early": 0,
+      "late": 0
+    },
+    {
+      "id": "changed-006",
+      "user": "875",
+      "family": "purchase",
+      "stratum": "changed",
+      "question": {
+        "qid": "QID9_10",
+        "name": "",
+        "text": "Please consider the following product category: Paper Towels. Suppose you are in a grocery store, and you see the following product in that category: Bounty Select-a-Size Paper Towels, 12 Double Rolls, White. The product is priced at: $26.62. Would you or would you not purchase this product?",
+        "options": [
+          "Yes, I would purchase the product",
+          "No, I would not purchase the product"
+        ]
+      },
+      "early": 0,
+      "late": 1
+    },
+    {
+      "id": "stable-007",
+      "user": "842",
+      "family": "purchase",
+      "stratum": "stable",
+      "question": {
+        "qid": "QID9_2",
+        "name": "",
+        "text": "Please consider the following product category: Candy - Non-Chocolate. Suppose you are in a grocery store, and you see the following product in that category: HARIBO Goldbears Original Gummy Bears, 28.8oz Stand Up Bag. The product is priced at: $2.59. Would you or would you not purchase this product?",
+        "options": [
+          "Yes, I would purchase the product",
+          "No, I would not purchase the product"
+        ]
+      },
+      "early": 1,
+      "late": 1
+    },
+    {
+      "id": "changed-008",
+      "user": "842",
+      "family": "purchase",
+      "stratum": "changed",
+      "question": {
+        "qid": "QID9_13",
+        "name": "",
+        "text": "Please consider the following product category: Frozen Foods. Suppose you are in a grocery store, and you see the following product in that category: Great Value All Natural Chicken Wing Sections, 4 lb (Frozen). The product is priced at: $23.36. Would you or would you not purchase this product?",
+        "options": [
+          "Yes, I would purchase the product",
+          "No, I would not purchase the product"
+        ]
+      },
+      "early": 0,
+      "late": 1
+    },
+    {
+      "id": "stable-009",
+      "user": "1289",
+      "family": "purchase",
+      "stratum": "stable",
+      "question": {
+        "qid": "QID9_1",
+        "name": "",
+        "text": "Please consider the following product category: Detergents - Heavy Duty - Liquid. Suppose you are in a grocery store, and you see the following product in that category: Purex Liquid Laundry Detergent Plus OXI, Stain Defense Technology, 128 Fluid Ounces, 85 Wash Loads. The product is priced at: $0.00. Would you or would you not purchase this product?",
+        "options": [
+          "Yes, I would purchase the product",
+          "No, I would not purchase the product"
+        ]
+      },
+      "early": 0,
+      "late": 0
+    },
+    {
+      "id": "changed-010",
+      "user": "1289",
+      "family": "purchase",
+      "stratum": "changed",
+      "question": {
+        "qid": "QID9_6",
+        "name": "",
+        "text": "Please consider the following product category: Bakery - Fresh Cakes. Suppose you are in a grocery store, and you see the following product in that category: Little Debbie Zebra Cakes, 13 oz. The product is priced at: $2.14. Would you or would you not purchase this product?",
+        "options": [
+          "Yes, I would purchase the product",
+          "No, I would not purchase the product"
+        ]
+      },
+      "early": 0,
+      "late": 1
+    },
+    {
+      "id": "stable-011",
+      "user": "1699",
+      "family": "purchase",
+      "stratum": "stable",
+      "question": {
+        "qid": "QID9_36",
+        "name": "",
+        "text": "Please consider the following product category: Refrigerated Entrees. Suppose you are in a grocery store, and you see the following product in that category: John Soules Foods Chicken Breast Fajita Strips, Refrigerated, 16oz, 18g Protein per 3oz Serving Size. The product is priced at: $10.76. Would you or would you not purchase this product?",
+        "options": [
+          "Yes, I would purchase the product",
+          "No, I would not purchase the product"
+        ]
+      },
+      "early": 1,
+      "late": 1
+    },
+    {
+      "id": "changed-012",
+      "user": "1699",
+      "family": "purchase",
+      "stratum": "changed",
+      "question": {
+        "qid": "QID9_4",
+        "name": "",
+        "text": "Please consider the following product category: Ground and Whole Bean Coffee. Suppose you are in a grocery store, and you see the following product in that category: Folgers Classic Roast Ground Coffee, Medium Roast, 40.3-Ounce Canister. The product is priced at: $0.00. Would you or would you not purchase this product?",
+        "options": [
+          "Yes, I would purchase the product",
+          "No, I would not purchase the product"
+        ]
+      },
+      "early": 0,
+      "late": 1
+    },
+    {
+      "id": "stable-013",
+      "user": "1028",
+      "family": "purchase",
+      "stratum": "stable",
+      "question": {
+        "qid": "QID9_4",
+        "name": "",
+        "text": "Please consider the following product category: Candy - Non-Chocolate. Suppose you are in a grocery store, and you see the following product in that category: HARIBO Goldbears Original Gummy Bears, 28.8oz Stand Up Bag. The product is priced at: $10.37. Would you or would you not purchase this product?",
+        "options": [
+          "Yes, I would purchase the product",
+          "No, I would not purchase the product"
+        ]
+      },
+      "early": 1,
+      "late": 1
+    },
+    {
+      "id": "changed-014",
+      "user": "1028",
+      "family": "purchase",
+      "stratum": "changed",
+      "question": {
+        "qid": "QID9_22",
+        "name": "",
+        "text": "Please consider the following product category: Fruit Juice. Suppose you are in a grocery store, and you see the following product in that category: Capri Sun Variety Pack with Fruit Punch, Strawberry Kiwi & Pacific Cooler Juice Box Pouches, 30 ct Box, 6 fl oz Pouches. The product is priced at: $15.09. Would you or would you not purchase this product?",
+        "options": [
+          "Yes, I would purchase the product",
+          "No, I would not purchase the product"
+        ]
+      },
+      "early": 0,
+      "late": 1
+    },
+    {
+      "id": "stable-015",
+      "user": "746",
+      "family": "purchase",
+      "stratum": "stable",
+      "question": {
+        "qid": "QID9_27",
+        "name": "",
+        "text": "Please consider the following product category: Fruit Juice. Suppose you are in a grocery store, and you see the following product in that category: Capri Sun Variety Pack with Fruit Punch, Strawberry Kiwi & Pacific Cooler Juice Box Pouches, 30 ct Box, 6 fl oz Pouches. The product is priced at: $0.00. Would you or would you not purchase this product?",
+        "options": [
+          "Yes, I would purchase the product",
+          "No, I would not purchase the product"
+        ]
+      },
+      "early": 0,
+      "late": 0
+    },
+    {
+      "id": "changed-016",
+      "user": "746",
+      "family": "purchase",
+      "stratum": "changed",
+      "question": {
+        "qid": "QID9_13",
+        "name": "",
+        "text": "Please consider the following product category: Candy - Non-Chocolate. Suppose you are in a grocery store, and you see the following product in that category: HARIBO Goldbears Original Gummy Bears, 28.8oz Stand Up Bag. The product is priced at: $7.78. Would you or would you not purchase this product?",
+        "options": [
+          "Yes, I would purchase the product",
+          "No, I would not purchase the product"
+        ]
+      },
+      "early": 0,
+      "late": 1
+    },
+    {
+      "id": "stable-017",
+      "user": "372",
+      "family": "purchase",
+      "stratum": "stable",
+      "question": {
+        "qid": "QID9_30",
+        "name": "",
+        "text": "Please consider the following product category: Cat Food - Wet Type. Suppose you are in a grocery store, and you see the following product in that category: Purina Fancy Feast Chicken Feast Classic Grain Free Wet Cat Food Pate - 3 oz. Can. The product is priced at: $0.18. Would you or would you not purchase this product?",
+        "options": [
+          "Yes, I would purchase the product",
+          "No, I would not purchase the product"
+        ]
+      },
+      "early": 0,
+      "late": 0
+    },
+    {
+      "id": "changed-018",
+      "user": "372",
+      "family": "purchase",
+      "stratum": "changed",
+      "question": {
+        "qid": "QID9_25",
+        "name": "",
+        "text": "Please consider the following product category: Soup. Suppose you are in a grocery store, and you see the following product in that category: Maruchan Ramen Noodle Chicken Flavor Soup, 3 Oz, 12 Count Shelf Stable Package. The product is priced at: $9.97. Would you or would you not purchase this product?",
+        "options": [
+          "Yes, I would purchase the product",
+          "No, I would not purchase the product"
+        ]
+      },
+      "early": 0,
+      "late": 1
+    },
+    {
+      "id": "stable-019",
+      "user": "844",
+      "family": "purchase",
+      "stratum": "stable",
+      "question": {
+        "qid": "QID9_40",
+        "name": "",
+        "text": "Please consider the following product category: Lunchmeat - Sliced - Refrigerated. Suppose you are in a grocery store, and you see the following product in that category: Oscar Mayer Chopped Ham & Water product Deli Lunch Meat, 16 Oz Package. The product is priced at: $1.73. Would you or would you not purchase this product?",
+        "options": [
+          "Yes, I would purchase the product",
+          "No, I would not purchase the product"
+        ]
+      },
+      "early": 0,
+      "late": 0
+    },
+    {
+      "id": "changed-020",
+      "user": "844",
+      "family": "purchase",
+      "stratum": "changed",
+      "question": {
+        "qid": "QID9_21",
+        "name": "",
+        "text": "Please consider the following product category: Dairy Products. Suppose you are in a grocery store, and you see the following product in that category: Land O Lakes Salted Stick Butter, 16 oz, 4 Sticks. The product is priced at: $7.39. Would you or would you not purchase this product?",
+        "options": [
+          "Yes, I would purchase the product",
+          "No, I would not purchase the product"
+        ]
+      },
+      "early": 0,
+      "late": 1
+    },
+    {
+      "id": "stable-021",
+      "user": "1066",
+      "family": "purchase",
+      "stratum": "stable",
+      "question": {
+        "qid": "QID9_6",
+        "name": "",
+        "text": "Please consider the following product category: Paper Towels. Suppose you are in a grocery store, and you see the following product in that category: Bounty Select-a-Size Paper Towels, 12 Double Rolls, White. The product is priced at: $44.36. Would you or would you not purchase this product?",
+        "options": [
+          "Yes, I would purchase the product",
+          "No, I would not purchase the product"
+        ]
+      },
+      "early": 1,
+      "late": 1
+    },
+    {
+      "id": "changed-022",
+      "user": "1066",
+      "family": "purchase",
+      "stratum": "changed",
+      "question": {
+        "qid": "QID9_33",
+        "name": "",
+        "text": "Please consider the following product category: Cleaning Supplies. Suppose you are in a grocery store, and you see the following product in that category: ARM & HAMMER Pure Baking Soda, For Baking, Cleaning & Deodorizing, 1 lb Box. The product is priced at: $2.77. Would you or would you not purchase this product?",
+        "options": [
+          "Yes, I would purchase the product",
+          "No, I would not purchase the product"
+        ]
+      },
+      "early": 0,
+      "late": 1
+    },
+    {
+      "id": "stable-023",
+      "user": "1964",
+      "family": "purchase",
+      "stratum": "stable",
+      "question": {
+        "qid": "QID9_17",
+        "name": "",
+        "text": "Please consider the following product category: Ground and Whole Bean Coffee. Suppose you are in a grocery store, and you see the following product in that category: Folgers Classic Roast Ground Coffee, Medium Roast, 40.3-Ounce Canister. The product is priced at: $10.59. Would you or would you not purchase this product?",
+        "options": [
+          "Yes, I would purchase the product",
+          "No, I would not purchase the product"
+        ]
+      },
+      "early": 0,
+      "late": 0
+    },
+    {
+      "id": "changed-024",
+      "user": "1964",
+      "family": "purchase",
+      "stratum": "changed",
+      "question": {
+        "qid": "QID9_5",
+        "name": "",
+        "text": "Please consider the following product category: Light Beer (Low Calorie/Alcohol). Suppose you are in a grocery store, and you see the following product in that category: Bud Light Beer, 24 Pack, 12 fl oz Aluminum Cans, 4.2% ABV, Domestic Lager. The product is priced at: $25.18. Would you or would you not purchase this product?",
+        "options": [
+          "Yes, I would purchase the product",
+          "No, I would not purchase the product"
+        ]
+      },
+      "early": 0,
+      "late": 1
+    },
+    {
+      "id": "stable-025",
+      "user": "517",
+      "family": "purchase",
+      "stratum": "stable",
+      "question": {
+        "qid": "QID9_29",
+        "name": "",
+        "text": "Please consider the following product category: Beer. Suppose you are in a grocery store, and you see the following product in that category: Stella Artois Lager, 12 Pack, 11.2 fl oz Glass Bottles, 5% ABV, Domestic Beer. The product is priced at: $6.29. Would you or would you not purchase this product?",
+        "options": [
+          "Yes, I would purchase the product",
+          "No, I would not purchase the product"
+        ]
+      },
+      "early": 1,
+      "late": 1
+    },
+    {
+      "id": "changed-026",
+      "user": "517",
+      "family": "purchase",
+      "stratum": "changed",
+      "question": {
+        "qid": "QID9_7",
+        "name": "",
+        "text": "Please consider the following product category: Snacks - Tortilla Chips. Suppose you are in a grocery store, and you see the following product in that category: Doritos Nacho Cheese Tortilla Snack Chips, Party Size, 14.5 oz Bag. The product is priced at: $7.13. Would you or would you not purchase this product?",
+        "options": [
+          "Yes, I would purchase the product",
+          "No, I would not purchase the product"
+        ]
+      },
+      "early": 1,
+      "late": 0
+    },
+    {
+      "id": "stable-027",
+      "user": "145",
+      "family": "purchase",
+      "stratum": "stable",
+      "question": {
+        "qid": "QID9_3",
+        "name": "",
+        "text": "Please consider the following product category: Soft Drinks - Low Calorie. Suppose you are in a grocery store, and you see the following product in that category: Coca-Cola Zero Sugar Soda Pop, 16.9 fl oz, 6 Pack Cans. The product is priced at: $6.22. Would you or would you not purchase this product?",
+        "options": [
+          "Yes, I would purchase the product",
+          "No, I would not purchase the product"
+        ]
+      },
+      "early": 1,
+      "late": 1
+    },
+    {
+      "id": "changed-028",
+      "user": "145",
+      "family": "purchase",
+      "stratum": "changed",
+      "question": {
+        "qid": "QID9_16",
+        "name": "",
+        "text": "Please consider the following product category: Ice Cream. Suppose you are in a grocery store, and you see the following product in that category: Haagen Dazs Coffee Ice Cream, Gluten Free, Kosher, 14.0 oz. The product is priced at: $6.69. Would you or would you not purchase this product?",
+        "options": [
+          "Yes, I would purchase the product",
+          "No, I would not purchase the product"
+        ]
+      },
+      "early": 1,
+      "late": 0
+    },
+    {
+      "id": "stable-029",
+      "user": "1386",
+      "family": "purchase",
+      "stratum": "stable",
+      "question": {
+        "qid": "QID9_24",
+        "name": "",
+        "text": "Please consider the following product category: Light Beer (Low Calorie/Alcohol). Suppose you are in a grocery store, and you see the following product in that category: Bud Light Beer, 24 Pack, 12 fl oz Aluminum Cans, 4.2% ABV, Domestic Lager. The product is priced at: $29.37. Would you or would you not purchase this product?",
+        "options": [
+          "Yes, I would purchase the product",
+          "No, I would not purchase the product"
+        ]
+      },
+      "early": 1,
+      "late": 1
+    },
+    {
+      "id": "changed-030",
+      "user": "1386",
+      "family": "purchase",
+      "stratum": "changed",
+      "question": {
+        "qid": "QID9_13",
+        "name": "",
+        "text": "Please consider the following product category: Cookies. Suppose you are in a grocery store, and you see the following product in that category: Little Debbie Oatmeal Creme Pies, 12 ct, 16.2 oz. The product is priced at: $3.75. Would you or would you not purchase this product?",
+        "options": [
+          "Yes, I would purchase the product",
+          "No, I would not purchase the product"
+        ]
+      },
+      "early": 1,
+      "late": 0
+    },
+    {
+      "id": "stable-031",
+      "user": "645",
+      "family": "purchase",
+      "stratum": "stable",
+      "question": {
+        "qid": "QID9_21",
+        "name": "",
+        "text": "Please consider the following product category: Candy - Chocolate. Suppose you are in a grocery store, and you see the following product in that category: Hershey's Milk Chocolate Candy, Bars 1.55 oz, 6 Count. The product is priced at: $6.48. Would you or would you not purchase this product?",
+        "options": [
+          "Yes, I would purchase the product",
+          "No, I would not purchase the product"
+        ]
+      },
+      "early": 1,
+      "late": 1
+    },
+    {
+      "id": "changed-032",
+      "user": "645",
+      "family": "purchase",
+      "stratum": "changed",
+      "question": {
+        "qid": "QID9_36",
+        "name": "",
+        "text": "Please consider the following product category: Bottled Water. Suppose you are in a grocery store, and you see the following product in that category: OZARKA Brand 100% Natural Spring Water, 16.9-ounce plastic bottles (Pack of 35). The product is priced at: $11.98. Would you or would you not purchase this product?",
+        "options": [
+          "Yes, I would purchase the product",
+          "No, I would not purchase the product"
+        ]
+      },
+      "early": 1,
+      "late": 0
+    },
+    {
+      "id": "stable-033",
+      "user": "1776",
+      "family": "purchase",
+      "stratum": "stable",
+      "question": {
+        "qid": "QID9_14",
+        "name": "",
+        "text": "Please consider the following product category: Cold Remedies - Adult. Suppose you are in a grocery store, and you see the following product in that category: Equate Value Size Honey Lemon Cough Drops with Menthol, 160 Count. The product is priced at: $9.36. Would you or would you not purchase this product?",
+        "options": [
+          "Yes, I would purchase the product",
+          "No, I would not purchase the product"
+        ]
+      },
+      "early": 1,
+      "late": 1
+    },
+    {
+      "id": "changed-034",
+      "user": "1776",
+      "family": "purchase",
+      "stratum": "changed",
+      "question": {
+        "qid": "QID9_19",
+        "name": "",
+        "text": "Please consider the following product category: Snacks - Potato Chips. Suppose you are in a grocery store, and you see the following product in that category: Lay's Classic Potato Snack Chips, Party Size, 13 oz Bag. The product is priced at: $2.18. Would you or would you not purchase this product?",
+        "options": [
+          "Yes, I would purchase the product",
+          "No, I would not purchase the product"
+        ]
+      },
+      "early": 1,
+      "late": 0
+    },
+    {
+      "id": "stable-035",
+      "user": "569",
+      "family": "purchase",
+      "stratum": "stable",
+      "question": {
+        "qid": "QID9_15",
+        "name": "",
+        "text": "Please consider the following product category: Refrigerated Deli Meats. Suppose you are in a grocery store, and you see the following product in that category: Goya Cooked Ham 16 oz. The product is priced at: $12.00. Would you or would you not purchase this product?",
+        "options": [
+          "Yes, I would purchase the product",
+          "No, I would not purchase the product"
+        ]
+      },
+      "early": 0,
+      "late": 0
+    },
+    {
+      "id": "changed-036",
+      "user": "569",
+      "family": "purchase",
+      "stratum": "changed",
+      "question": {
+        "qid": "QID9_18",
+        "name": "",
+        "text": "Please consider the following product category: Bottled Water. Suppose you are in a grocery store, and you see the following product in that category: OZARKA Brand 100% Natural Spring Water, 16.9-ounce plastic bottles (Pack of 35). The product is priced at: $11.98. Would you or would you not purchase this product?",
+        "options": [
+          "Yes, I would purchase the product",
+          "No, I would not purchase the product"
+        ]
+      },
+      "early": 1,
+      "late": 0
+    },
+    {
+      "id": "stable-037",
+      "user": "1267",
+      "family": "purchase",
+      "stratum": "stable",
+      "question": {
+        "qid": "QID9_32",
+        "name": "",
+        "text": "Please consider the following product category: Cold Remedies - Adult. Suppose you are in a grocery store, and you see the following product in that category: Equate Value Size Honey Lemon Cough Drops with Menthol, 160 Count. The product is priced at: $4.68. Would you or would you not purchase this product?",
+        "options": [
+          "Yes, I would purchase the product",
+          "No, I would not purchase the product"
+        ]
+      },
+      "early": 0,
+      "late": 0
+    },
+    {
+      "id": "changed-038",
+      "user": "1267",
+      "family": "purchase",
+      "stratum": "changed",
+      "question": {
+        "qid": "QID9_7",
+        "name": "",
+        "text": "Please consider the following product category: Cookies. Suppose you are in a grocery store, and you see the following product in that category: Little Debbie Oatmeal Creme Pies, 12 ct, 16.2 oz. The product is priced at: $3.22. Would you or would you not purchase this product?",
+        "options": [
+          "Yes, I would purchase the product",
+          "No, I would not purchase the product"
+        ]
+      },
+      "early": 1,
+      "late": 0
+    },
+    {
+      "id": "stable-039",
+      "user": "1923",
+      "family": "purchase",
+      "stratum": "stable",
+      "question": {
+        "qid": "QID9_7",
+        "name": "",
+        "text": "Please consider the following product category: Cold Remedies - Adult. Suppose you are in a grocery store, and you see the following product in that category: Equate Value Size Honey Lemon Cough Drops with Menthol, 160 Count. The product is priced at: $1.87. Would you or would you not purchase this product?",
+        "options": [
+          "Yes, I would purchase the product",
+          "No, I would not purchase the product"
+        ]
+      },
+      "early": 0,
+      "late": 0
+    },
+    {
+      "id": "changed-040",
+      "user": "1923",
+      "family": "purchase",
+      "stratum": "changed",
+      "question": {
+        "qid": "QID9_27",
+        "name": "",
+        "text": "Please consider the following product category: Baby Milk and Milk Flavoring. Suppose you are in a grocery store, and you see the following product in that category: Horizon Organic Shelf-Stable Whole Milk Boxes, 8 oz., 12 Pack. The product is priced at: $5.59. Would you or would you not purchase this product?",
+        "options": [
+          "Yes, I would purchase the product",
+          "No, I would not purchase the product"
+        ]
+      },
+      "early": 1,
+      "late": 0
+    },
+    {
+      "id": "stable-041",
+      "user": "297",
+      "family": "purchase",
+      "stratum": "stable",
+      "question": {
+        "qid": "QID9_14",
+        "name": "",
+        "text": "Please consider the following product category: Fruit Drinks. Suppose you are in a grocery store, and you see the following product in that category: Kool Aid Jammers Variety Pack with Tropical Punch, Grape & Cherry Kids Drink 0% Juice Box Pouches, 30 Ct Box, 6 fl oz Pouches. The product is priced at: $5.82. Would you or would you not purchase this product?",
+        "options": [
+          "Yes, I would purchase the product",
+          "No, I would not purchase the product"
+        ]
+      },
+      "early": 1,
+      "late": 1
+    },
+    {
+      "id": "changed-042",
+      "user": "297",
+      "family": "purchase",
+      "stratum": "changed",
+      "question": {
+        "qid": "QID9_31",
+        "name": "",
+        "text": "Please consider the following product category: Cleaning Supplies. Suppose you are in a grocery store, and you see the following product in that category: ARM & HAMMER Pure Baking Soda, For Baking, Cleaning & Deodorizing, 1 lb Box. The product is priced at: $2.16. Would you or would you not purchase this product?",
+        "options": [
+          "Yes, I would purchase the product",
+          "No, I would not purchase the product"
+        ]
+      },
+      "early": 1,
+      "late": 0
+    },
+    {
+      "id": "stable-043",
+      "user": "176",
+      "family": "purchase",
+      "stratum": "stable",
+      "question": {
+        "qid": "QID9_17",
+        "name": "",
+        "text": "Please consider the following product category: Baby Milk and Milk Flavoring. Suppose you are in a grocery store, and you see the following product in that category: Horizon Organic Shelf-Stable Whole Milk Boxes, 8 oz., 12 Pack. The product is priced at: $11.18. Would you or would you not purchase this product?",
+        "options": [
+          "Yes, I would purchase the product",
+          "No, I would not purchase the product"
+        ]
+      },
+      "early": 1,
+      "late": 1
+    },
+    {
+      "id": "changed-044",
+      "user": "176",
+      "family": "purchase",
+      "stratum": "changed",
+      "question": {
+        "qid": "QID9_27",
+        "name": "",
+        "text": "Please consider the following product category: Detergents - Heavy Duty - Liquid. Suppose you are in a grocery store, and you see the following product in that category: Purex Liquid Laundry Detergent Plus OXI, Stain Defense Technology, 128 Fluid Ounces, 85 Wash Loads. The product is priced at: $17.95. Would you or would you not purchase this product?",
+        "options": [
+          "Yes, I would purchase the product",
+          "No, I would not purchase the product"
+        ]
+      },
+      "early": 1,
+      "late": 0
+    },
+    {
+      "id": "stable-045",
+      "user": "51",
+      "family": "purchase",
+      "stratum": "stable",
+      "question": {
+        "qid": "QID9_36",
+        "name": "",
+        "text": "Please consider the following product category: Bakery - Fresh Cakes. Suppose you are in a grocery store, and you see the following product in that category: Little Debbie Zebra Cakes, 13 oz. The product is priced at: $3.75. Would you or would you not purchase this product?",
+        "options": [
+          "Yes, I would purchase the product",
+          "No, I would not purchase the product"
+        ]
+      },
+      "early": 1,
+      "late": 1
+    },
+    {
+      "id": "changed-046",
+      "user": "51",
+      "family": "purchase",
+      "stratum": "changed",
+      "question": {
+        "qid": "QID9_17",
+        "name": "",
+        "text": "Please consider the following product category: Cereal - Ready to Eat. Suppose you are in a grocery store, and you see the following product in that category: Cinnamon Toast Crunch Breakfast Cereal, Crispy Cinnamon Cereal, Family Size, 18.8 oz. The product is priced at: $0.99. Would you or would you not purchase this product?",
+        "options": [
+          "Yes, I would purchase the product",
+          "No, I would not purchase the product"
+        ]
+      },
+      "early": 1,
+      "late": 0
+    },
+    {
+      "id": "stable-047",
+      "user": "440",
+      "family": "purchase",
+      "stratum": "stable",
+      "question": {
+        "qid": "QID9_11",
+        "name": "",
+        "text": "Please consider the following product category: Cookies. Suppose you are in a grocery store, and you see the following product in that category: Little Debbie Oatmeal Creme Pies, 12 ct, 16.2 oz. The product is priced at: $4.82. Would you or would you not purchase this product?",
+        "options": [
+          "Yes, I would purchase the product",
+          "No, I would not purchase the product"
+        ]
+      },
+      "early": 1,
+      "late": 1
+    },
+    {
+      "id": "changed-048",
+      "user": "440",
+      "family": "purchase",
+      "stratum": "changed",
+      "question": {
+        "qid": "QID9_27",
+        "name": "",
+        "text": "Please consider the following product category: Soft Drinks - Low Calorie. Suppose you are in a grocery store, and you see the following product in that category: Coca-Cola Zero Sugar Soda Pop, 16.9 fl oz, 6 Pack Cans. The product is priced at: $5.18. Would you or would you not purchase this product?",
+        "options": [
+          "Yes, I would purchase the product",
+          "No, I would not purchase the product"
+        ]
+      },
+      "early": 1,
+      "late": 0
+    },
+    {
+      "id": "stable-049",
+      "user": "1695",
+      "family": "purchase",
+      "stratum": "stable",
+      "question": {
+        "qid": "QID9_31",
+        "name": "",
+        "text": "Please consider the following product category: Bakery - Fresh Cakes. Suppose you are in a grocery store, and you see the following product in that category: Little Debbie Zebra Cakes, 13 oz. The product is priced at: $4.82. Would you or would you not purchase this product?",
+        "options": [
+          "Yes, I would purchase the product",
+          "No, I would not purchase the product"
+        ]
+      },
+      "early": 1,
+      "late": 1
+    },
+    {
+      "id": "changed-050",
+      "user": "1695",
+      "family": "purchase",
+      "stratum": "changed",
+      "question": {
+        "qid": "QID9_28",
+        "name": "",
+        "text": "Please consider the following product category: Cleaning Supplies. Suppose you are in a grocery store, and you see the following product in that category: ARM & HAMMER Pure Baking Soda, For Baking, Cleaning & Deodorizing, 1 lb Box. The product is priced at: $0.62. Would you or would you not purchase this product?",
+        "options": [
+          "Yes, I would purchase the product",
+          "No, I would not purchase the product"
+        ]
+      },
+      "early": 1,
+      "late": 0
+    },
+    {
+      "id": "stable-051",
+      "user": "1153",
+      "family": "benefit",
+      "stratum": "stable",
+      "question": {
+        "qid": "QID288#alcoholic beverages",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" alcoholic beverages",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 0,
+      "late": 0
+    },
+    {
+      "id": "changed-052",
+      "user": "1153",
+      "family": "benefit",
+      "stratum": "changed",
+      "question": {
+        "qid": "QID288#pesticides",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" pesticides",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 2,
+      "late": 4
+    },
+    {
+      "id": "stable-053",
+      "user": "1922",
+      "family": "benefit",
+      "stratum": "stable",
+      "question": {
+        "qid": "QID288#bicycles",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" bicycles",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 5,
+      "late": 5
+    },
+    {
+      "id": "changed-054",
+      "user": "1922",
+      "family": "benefit",
+      "stratum": "changed",
+      "question": {
+        "qid": "QID288#pesticides",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" pesticides",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 2,
+      "late": 4
+    },
+    {
+      "id": "stable-055",
+      "user": "56",
+      "family": "benefit",
+      "stratum": "stable",
+      "question": {
+        "qid": "QID288#alcoholic beverages",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" alcoholic beverages",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 0,
+      "late": 0
+    },
+    {
+      "id": "changed-056",
+      "user": "56",
+      "family": "benefit",
+      "stratum": "changed",
+      "question": {
+        "qid": "QID288#chemical plants",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" chemical plants",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 0,
+      "late": 2
+    },
+    {
+      "id": "stable-057",
+      "user": "1729",
+      "family": "benefit",
+      "stratum": "stable",
+      "question": {
+        "qid": "QID288#bicycles",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" bicycles",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 6,
+      "late": 6
+    },
+    {
+      "id": "changed-058",
+      "user": "1729",
+      "family": "benefit",
+      "stratum": "changed",
+      "question": {
+        "qid": "QID288#chemical plants",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" chemical plants",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 0,
+      "late": 4
+    },
+    {
+      "id": "stable-059",
+      "user": "1440",
+      "family": "benefit",
+      "stratum": "stable",
+      "question": {
+        "qid": "QID288#bicycles",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" bicycles",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 6,
+      "late": 6
+    },
+    {
+      "id": "changed-060",
+      "user": "1440",
+      "family": "benefit",
+      "stratum": "changed",
+      "question": {
+        "qid": "QID288#chemical plants",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" chemical plants",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 2,
+      "late": 4
+    },
+    {
+      "id": "stable-061",
+      "user": "1984",
+      "family": "benefit",
+      "stratum": "stable",
+      "question": {
+        "qid": "QID288#alcoholic beverages",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" alcoholic beverages",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 0,
+      "late": 0
+    },
+    {
+      "id": "changed-062",
+      "user": "1984",
+      "family": "benefit",
+      "stratum": "changed",
+      "question": {
+        "qid": "QID288#pesticides",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" pesticides",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 2,
+      "late": 5
+    },
+    {
+      "id": "stable-063",
+      "user": "617",
+      "family": "benefit",
+      "stratum": "stable",
+      "question": {
+        "qid": "QID288#alcoholic beverages",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" alcoholic beverages",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 4,
+      "late": 4
+    },
+    {
+      "id": "changed-064",
+      "user": "617",
+      "family": "benefit",
+      "stratum": "changed",
+      "question": {
+        "qid": "QID288#pesticides",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" pesticides",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 4,
+      "late": 2
+    },
+    {
+      "id": "stable-065",
+      "user": "487",
+      "family": "benefit",
+      "stratum": "stable",
+      "question": {
+        "qid": "QID288#bicycles",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" bicycles",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 4,
+      "late": 4
+    },
+    {
+      "id": "changed-066",
+      "user": "487",
+      "family": "benefit",
+      "stratum": "changed",
+      "question": {
+        "qid": "QID288#chemical plants",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" chemical plants",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 3,
+      "late": 1
+    },
+    {
+      "id": "stable-067",
+      "user": "833",
+      "family": "benefit",
+      "stratum": "stable",
+      "question": {
+        "qid": "QID288#pesticides",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" pesticides",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 3,
+      "late": 3
+    },
+    {
+      "id": "changed-068",
+      "user": "833",
+      "family": "benefit",
+      "stratum": "changed",
+      "question": {
+        "qid": "QID288#chemical plants",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" chemical plants",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 3,
+      "late": 0
+    },
+    {
+      "id": "stable-069",
+      "user": "1321",
+      "family": "benefit",
+      "stratum": "stable",
+      "question": {
+        "qid": "QID288#pesticides",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" pesticides",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 4,
+      "late": 4
+    },
+    {
+      "id": "changed-070",
+      "user": "1321",
+      "family": "benefit",
+      "stratum": "changed",
+      "question": {
+        "qid": "QID288#chemical plants",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" chemical plants",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 4,
+      "late": 2
+    },
+    {
+      "id": "stable-071",
+      "user": "1884",
+      "family": "benefit",
+      "stratum": "stable",
+      "question": {
+        "qid": "QID288#chemical plants",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" chemical plants",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 4,
+      "late": 4
+    },
+    {
+      "id": "changed-072",
+      "user": "1884",
+      "family": "benefit",
+      "stratum": "changed",
+      "question": {
+        "qid": "QID288#alcoholic beverages",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" alcoholic beverages",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 5,
+      "late": 3
+    },
+    {
+      "id": "stable-073",
+      "user": "901",
+      "family": "benefit",
+      "stratum": "stable",
+      "question": {
+        "qid": "QID288#alcoholic beverages",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" alcoholic beverages",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 1,
+      "late": 1
+    },
+    {
+      "id": "changed-074",
+      "user": "901",
+      "family": "benefit",
+      "stratum": "changed",
+      "question": {
+        "qid": "QID288#pesticides",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" pesticides",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 3,
+      "late": 0
+    },
+    {
+      "id": "stable-075",
+      "user": "752",
+      "family": "risk",
+      "stratum": "stable",
+      "question": {
+        "qid": "QID289#chemical plants",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" chemical plants",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 6,
+      "late": 6
+    },
+    {
+      "id": "changed-076",
+      "user": "752",
+      "family": "risk",
+      "stratum": "changed",
+      "question": {
+        "qid": "QID289#alcoholic beverages",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" alcoholic beverages",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 2,
+      "late": 4
+    },
+    {
+      "id": "stable-077",
+      "user": "605",
+      "family": "risk",
+      "stratum": "stable",
+      "question": {
+        "qid": "QID289#chemical plants",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" chemical plants",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 5,
+      "late": 5
+    },
+    {
+      "id": "changed-078",
+      "user": "605",
+      "family": "risk",
+      "stratum": "changed",
+      "question": {
+        "qid": "QID289#bicycles",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" bicycles",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 1,
+      "late": 3
+    },
+    {
+      "id": "stable-079",
+      "user": "337",
+      "family": "risk",
+      "stratum": "stable",
+      "question": {
+        "qid": "QID289#bicycles",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" bicycles",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 4,
+      "late": 4
+    },
+    {
+      "id": "changed-080",
+      "user": "337",
+      "family": "risk",
+      "stratum": "changed",
+      "question": {
+        "qid": "QID289#alcoholic beverages",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" alcoholic beverages",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 2,
+      "late": 4
+    },
+    {
+      "id": "stable-081",
+      "user": "1541",
+      "family": "risk",
+      "stratum": "stable",
+      "question": {
+        "qid": "QID289#pesticides",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" pesticides",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 5,
+      "late": 5
+    },
+    {
+      "id": "changed-082",
+      "user": "1541",
+      "family": "risk",
+      "stratum": "changed",
+      "question": {
+        "qid": "QID289#alcoholic beverages",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" alcoholic beverages",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 4,
+      "late": 6
+    },
+    {
+      "id": "stable-083",
+      "user": "805",
+      "family": "risk",
+      "stratum": "stable",
+      "question": {
+        "qid": "QID289#pesticides",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" pesticides",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 6,
+      "late": 6
+    },
+    {
+      "id": "changed-084",
+      "user": "805",
+      "family": "risk",
+      "stratum": "changed",
+      "question": {
+        "qid": "QID289#bicycles",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" bicycles",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 0,
+      "late": 2
+    },
+    {
+      "id": "stable-085",
+      "user": "1071",
+      "family": "risk",
+      "stratum": "stable",
+      "question": {
+        "qid": "QID289#bicycles",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" bicycles",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 0,
+      "late": 0
+    },
+    {
+      "id": "changed-086",
+      "user": "1071",
+      "family": "risk",
+      "stratum": "changed",
+      "question": {
+        "qid": "QID289#chemical plants",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" chemical plants",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 4,
+      "late": 6
+    },
+    {
+      "id": "stable-087",
+      "user": "1926",
+      "family": "risk",
+      "stratum": "stable",
+      "question": {
+        "qid": "QID289#chemical plants",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" chemical plants",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 5,
+      "late": 5
+    },
+    {
+      "id": "changed-088",
+      "user": "1926",
+      "family": "risk",
+      "stratum": "changed",
+      "question": {
+        "qid": "QID289#alcoholic beverages",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" alcoholic beverages",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 4,
+      "late": 2
+    },
+    {
+      "id": "stable-089",
+      "user": "1538",
+      "family": "risk",
+      "stratum": "stable",
+      "question": {
+        "qid": "QID289#chemical plants",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" chemical plants",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 5,
+      "late": 5
+    },
+    {
+      "id": "changed-090",
+      "user": "1538",
+      "family": "risk",
+      "stratum": "changed",
+      "question": {
+        "qid": "QID289#bicycles",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" bicycles",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 4,
+      "late": 2
+    },
+    {
+      "id": "stable-091",
+      "user": "1468",
+      "family": "risk",
+      "stratum": "stable",
+      "question": {
+        "qid": "QID289#chemical plants",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" chemical plants",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 5,
+      "late": 5
+    },
+    {
+      "id": "changed-092",
+      "user": "1468",
+      "family": "risk",
+      "stratum": "changed",
+      "question": {
+        "qid": "QID289#alcoholic beverages",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" alcoholic beverages",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 4,
+      "late": 2
+    },
+    {
+      "id": "stable-093",
+      "user": "1589",
+      "family": "risk",
+      "stratum": "stable",
+      "question": {
+        "qid": "QID289#alcoholic beverages",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" alcoholic beverages",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 5,
+      "late": 5
+    },
+    {
+      "id": "changed-094",
+      "user": "1589",
+      "family": "risk",
+      "stratum": "changed",
+      "question": {
+        "qid": "QID289#pesticides",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" pesticides",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 4,
+      "late": 1
+    },
+    {
+      "id": "stable-095",
+      "user": "896",
+      "family": "risk",
+      "stratum": "stable",
+      "question": {
+        "qid": "QID289#bicycles",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" bicycles",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 4,
+      "late": 4
+    },
+    {
+      "id": "changed-096",
+      "user": "896",
+      "family": "risk",
+      "stratum": "changed",
+      "question": {
+        "qid": "QID289#pesticides",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" pesticides",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 6,
+      "late": 4
+    },
+    {
+      "id": "stable-097",
+      "user": "1137",
+      "family": "risk",
+      "stratum": "stable",
+      "question": {
+        "qid": "QID289#pesticides",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" pesticides",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 4,
+      "late": 4
+    },
+    {
+      "id": "changed-098",
+      "user": "1137",
+      "family": "risk",
+      "stratum": "changed",
+      "question": {
+        "qid": "QID289#chemical plants",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" chemical plants",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 4,
+      "late": 2
+    },
+    {
+      "id": "stable-099",
+      "user": "112",
+      "family": "risk",
+      "stratum": "stable",
+      "question": {
+        "qid": "QID289#chemical plants",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" chemical plants",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 6,
+      "late": 6
+    },
+    {
+      "id": "changed-100",
+      "user": "112",
+      "family": "risk",
+      "stratum": "changed",
+      "question": {
+        "qid": "QID289#pesticides",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" pesticides",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 6,
+      "late": 4
+    }
+  ]
+}

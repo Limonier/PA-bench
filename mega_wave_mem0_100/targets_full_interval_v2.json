@@ -1,0 +1,2406 @@
+{
+  "protocol": "wave-mem0-100-v2-full-interval",
+  "targets": [
+    {
+      "id": "stable-001",
+      "user": "461",
+      "family": "risk",
+      "stratum": "stable",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID289#alcoholic beverages",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" alcoholic beverages",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 4,
+      "late": 4
+    },
+    {
+      "id": "changed-002",
+      "user": "461",
+      "family": "risk",
+      "stratum": "changed",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID289#pesticides",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" pesticides",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 1,
+      "late": 4
+    },
+    {
+      "id": "stable-003",
+      "user": "1675",
+      "family": "risk",
+      "stratum": "stable",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID289#alcoholic beverages",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" alcoholic beverages",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 6,
+      "late": 6
+    },
+    {
+      "id": "changed-004",
+      "user": "1675",
+      "family": "risk",
+      "stratum": "changed",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID289#bicycles",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" bicycles",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 2,
+      "late": 4
+    },
+    {
+      "id": "stable-005",
+      "user": "1568",
+      "family": "risk",
+      "stratum": "stable",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID289#alcoholic beverages",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" alcoholic beverages",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 6,
+      "late": 6
+    },
+    {
+      "id": "changed-006",
+      "user": "1568",
+      "family": "risk",
+      "stratum": "changed",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID289#bicycles",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" bicycles",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 1,
+      "late": 6
+    },
+    {
+      "id": "stable-007",
+      "user": "624",
+      "family": "risk",
+      "stratum": "stable",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID289#bicycles",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" bicycles",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 0,
+      "late": 0
+    },
+    {
+      "id": "changed-008",
+      "user": "624",
+      "family": "risk",
+      "stratum": "changed",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID289#pesticides",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" pesticides",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 4,
+      "late": 6
+    },
+    {
+      "id": "stable-009",
+      "user": "523",
+      "family": "risk",
+      "stratum": "stable",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID289#pesticides",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" pesticides",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 6,
+      "late": 6
+    },
+    {
+      "id": "changed-010",
+      "user": "523",
+      "family": "risk",
+      "stratum": "changed",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID289#alcoholic beverages",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" alcoholic beverages",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 2,
+      "late": 4
+    },
+    {
+      "id": "stable-011",
+      "user": "534",
+      "family": "risk",
+      "stratum": "stable",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID289#alcoholic beverages",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" alcoholic beverages",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 5,
+      "late": 5
+    },
+    {
+      "id": "changed-012",
+      "user": "534",
+      "family": "risk",
+      "stratum": "changed",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID289#bicycles",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" bicycles",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 1,
+      "late": 4
+    },
+    {
+      "id": "stable-013",
+      "user": "373",
+      "family": "risk",
+      "stratum": "stable",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID289#pesticides",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" pesticides",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 6,
+      "late": 6
+    },
+    {
+      "id": "changed-014",
+      "user": "373",
+      "family": "risk",
+      "stratum": "changed",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID289#bicycles",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" bicycles",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 2,
+      "late": 5
+    },
+    {
+      "id": "stable-015",
+      "user": "802",
+      "family": "risk",
+      "stratum": "stable",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID289#alcoholic beverages",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" alcoholic beverages",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 4,
+      "late": 4
+    },
+    {
+      "id": "changed-016",
+      "user": "802",
+      "family": "risk",
+      "stratum": "changed",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID289#bicycles",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" bicycles",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 1,
+      "late": 4
+    },
+    {
+      "id": "stable-017",
+      "user": "805",
+      "family": "risk",
+      "stratum": "stable",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID289#pesticides",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" pesticides",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 6,
+      "late": 6
+    },
+    {
+      "id": "changed-018",
+      "user": "805",
+      "family": "risk",
+      "stratum": "changed",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID289#bicycles",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" bicycles",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 0,
+      "late": 2
+    },
+    {
+      "id": "stable-019",
+      "user": "1995",
+      "family": "risk",
+      "stratum": "stable",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID289#chemical plants",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" chemical plants",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 3,
+      "late": 3
+    },
+    {
+      "id": "changed-020",
+      "user": "1995",
+      "family": "risk",
+      "stratum": "changed",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID289#alcoholic beverages",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" alcoholic beverages",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 2,
+      "late": 4
+    },
+    {
+      "id": "stable-021",
+      "user": "1425",
+      "family": "risk",
+      "stratum": "stable",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID289#pesticides",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" pesticides",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 6,
+      "late": 6
+    },
+    {
+      "id": "changed-022",
+      "user": "1425",
+      "family": "risk",
+      "stratum": "changed",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID289#bicycles",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" bicycles",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 0,
+      "late": 4
+    },
+    {
+      "id": "stable-023",
+      "user": "1892",
+      "family": "risk",
+      "stratum": "stable",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID289#chemical plants",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" chemical plants",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 4,
+      "late": 4
+    },
+    {
+      "id": "changed-024",
+      "user": "1892",
+      "family": "risk",
+      "stratum": "changed",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID289#alcoholic beverages",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" alcoholic beverages",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 4,
+      "late": 6
+    },
+    {
+      "id": "stable-025",
+      "user": "970",
+      "family": "risk",
+      "stratum": "stable",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID289#alcoholic beverages",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" alcoholic beverages",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 5,
+      "late": 5
+    },
+    {
+      "id": "changed-026",
+      "user": "970",
+      "family": "risk",
+      "stratum": "changed",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID289#bicycles",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" bicycles",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 4,
+      "late": 1
+    },
+    {
+      "id": "stable-027",
+      "user": "795",
+      "family": "risk",
+      "stratum": "stable",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID289#alcoholic beverages",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" alcoholic beverages",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 6,
+      "late": 6
+    },
+    {
+      "id": "changed-028",
+      "user": "795",
+      "family": "risk",
+      "stratum": "changed",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID289#bicycles",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" bicycles",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 3,
+      "late": 0
+    },
+    {
+      "id": "stable-029",
+      "user": "33",
+      "family": "risk",
+      "stratum": "stable",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID289#chemical plants",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" chemical plants",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 5,
+      "late": 5
+    },
+    {
+      "id": "changed-030",
+      "user": "33",
+      "family": "risk",
+      "stratum": "changed",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID289#bicycles",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" bicycles",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 4,
+      "late": 2
+    },
+    {
+      "id": "stable-031",
+      "user": "403",
+      "family": "risk",
+      "stratum": "stable",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID289#bicycles",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" bicycles",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 0,
+      "late": 0
+    },
+    {
+      "id": "changed-032",
+      "user": "403",
+      "family": "risk",
+      "stratum": "changed",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID289#alcoholic beverages",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" alcoholic beverages",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 6,
+      "late": 4
+    },
+    {
+      "id": "stable-033",
+      "user": "823",
+      "family": "risk",
+      "stratum": "stable",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID289#pesticides",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" pesticides",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 5,
+      "late": 5
+    },
+    {
+      "id": "changed-034",
+      "user": "823",
+      "family": "risk",
+      "stratum": "changed",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID289#bicycles",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" bicycles",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 3,
+      "late": 1
+    },
+    {
+      "id": "stable-035",
+      "user": "1370",
+      "family": "risk",
+      "stratum": "stable",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID289#pesticides",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" pesticides",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 2,
+      "late": 2
+    },
+    {
+      "id": "changed-036",
+      "user": "1370",
+      "family": "risk",
+      "stratum": "changed",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID289#alcoholic beverages",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" alcoholic beverages",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 4,
+      "late": 2
+    },
+    {
+      "id": "stable-037",
+      "user": "1136",
+      "family": "risk",
+      "stratum": "stable",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID289#pesticides",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" pesticides",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 4,
+      "late": 4
+    },
+    {
+      "id": "changed-038",
+      "user": "1136",
+      "family": "risk",
+      "stratum": "changed",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID289#bicycles",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" bicycles",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 4,
+      "late": 2
+    },
+    {
+      "id": "stable-039",
+      "user": "1122",
+      "family": "risk",
+      "stratum": "stable",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID289#pesticides",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" pesticides",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 5,
+      "late": 5
+    },
+    {
+      "id": "changed-040",
+      "user": "1122",
+      "family": "risk",
+      "stratum": "changed",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID289#bicycles",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" bicycles",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 4,
+      "late": 2
+    },
+    {
+      "id": "stable-041",
+      "user": "840",
+      "family": "risk",
+      "stratum": "stable",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID289#alcoholic beverages",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" alcoholic beverages",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 3,
+      "late": 3
+    },
+    {
+      "id": "changed-042",
+      "user": "840",
+      "family": "risk",
+      "stratum": "changed",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID289#bicycles",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" bicycles",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 4,
+      "late": 2
+    },
+    {
+      "id": "stable-043",
+      "user": "761",
+      "family": "risk",
+      "stratum": "stable",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID289#bicycles",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" bicycles",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 1,
+      "late": 1
+    },
+    {
+      "id": "changed-044",
+      "user": "761",
+      "family": "risk",
+      "stratum": "changed",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID289#pesticides",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" pesticides",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 6,
+      "late": 4
+    },
+    {
+      "id": "stable-045",
+      "user": "1011",
+      "family": "risk",
+      "stratum": "stable",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID289#alcoholic beverages",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" alcoholic beverages",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 5,
+      "late": 5
+    },
+    {
+      "id": "changed-046",
+      "user": "1011",
+      "family": "risk",
+      "stratum": "changed",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID289#bicycles",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" bicycles",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 4,
+      "late": 0
+    },
+    {
+      "id": "stable-047",
+      "user": "1718",
+      "family": "risk",
+      "stratum": "stable",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID289#alcoholic beverages",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" alcoholic beverages",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 5,
+      "late": 5
+    },
+    {
+      "id": "changed-048",
+      "user": "1718",
+      "family": "risk",
+      "stratum": "changed",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID289#chemical plants",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" chemical plants",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 4,
+      "late": 2
+    },
+    {
+      "id": "stable-049",
+      "user": "1962",
+      "family": "risk",
+      "stratum": "stable",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID289#chemical plants",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" chemical plants",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 5,
+      "late": 5
+    },
+    {
+      "id": "changed-050",
+      "user": "1962",
+      "family": "risk",
+      "stratum": "changed",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID289#bicycles",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all risky\" to \"extremely risky\" bicycles",
+        "options": [
+          "not at all risky",
+          "low risk",
+          "slightly risky",
+          "neutral",
+          "moderately risky",
+          "very risky",
+          "extremely risky"
+        ]
+      },
+      "early": 4,
+      "late": 2
+    },
+    {
+      "id": "stable-051",
+      "user": "947",
+      "family": "benefit",
+      "stratum": "stable",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID288#bicycles",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" bicycles",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 5,
+      "late": 5
+    },
+    {
+      "id": "changed-052",
+      "user": "947",
+      "family": "benefit",
+      "stratum": "changed",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID288#pesticides",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" pesticides",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 1,
+      "late": 3
+    },
+    {
+      "id": "stable-053",
+      "user": "637",
+      "family": "benefit",
+      "stratum": "stable",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID288#bicycles",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" bicycles",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 6,
+      "late": 6
+    },
+    {
+      "id": "changed-054",
+      "user": "637",
+      "family": "benefit",
+      "stratum": "changed",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID288#chemical plants",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" chemical plants",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 2,
+      "late": 4
+    },
+    {
+      "id": "stable-055",
+      "user": "1958",
+      "family": "benefit",
+      "stratum": "stable",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID288#bicycles",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" bicycles",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 5,
+      "late": 5
+    },
+    {
+      "id": "changed-056",
+      "user": "1958",
+      "family": "benefit",
+      "stratum": "changed",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID288#chemical plants",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" chemical plants",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 1,
+      "late": 3
+    },
+    {
+      "id": "stable-057",
+      "user": "1387",
+      "family": "benefit",
+      "stratum": "stable",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID288#bicycles",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" bicycles",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 5,
+      "late": 5
+    },
+    {
+      "id": "changed-058",
+      "user": "1387",
+      "family": "benefit",
+      "stratum": "changed",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID288#alcoholic beverages",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" alcoholic beverages",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 0,
+      "late": 3
+    },
+    {
+      "id": "stable-059",
+      "user": "287",
+      "family": "benefit",
+      "stratum": "stable",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID288#pesticides",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" pesticides",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 4,
+      "late": 4
+    },
+    {
+      "id": "changed-060",
+      "user": "287",
+      "family": "benefit",
+      "stratum": "changed",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID288#bicycles",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" bicycles",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 3,
+      "late": 5
+    },
+    {
+      "id": "stable-061",
+      "user": "405",
+      "family": "benefit",
+      "stratum": "stable",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID288#bicycles",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" bicycles",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 5,
+      "late": 5
+    },
+    {
+      "id": "changed-062",
+      "user": "405",
+      "family": "benefit",
+      "stratum": "changed",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID288#pesticides",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" pesticides",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 1,
+      "late": 3
+    },
+    {
+      "id": "stable-063",
+      "user": "1040",
+      "family": "benefit",
+      "stratum": "stable",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID288#pesticides",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" pesticides",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 4,
+      "late": 4
+    },
+    {
+      "id": "changed-064",
+      "user": "1040",
+      "family": "benefit",
+      "stratum": "changed",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID288#alcoholic beverages",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" alcoholic beverages",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 1,
+      "late": 4
+    },
+    {
+      "id": "stable-065",
+      "user": "1514",
+      "family": "benefit",
+      "stratum": "stable",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID288#chemical plants",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" chemical plants",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 3,
+      "late": 3
+    },
+    {
+      "id": "changed-066",
+      "user": "1514",
+      "family": "benefit",
+      "stratum": "changed",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID288#alcoholic beverages",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" alcoholic beverages",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 0,
+      "late": 3
+    },
+    {
+      "id": "stable-067",
+      "user": "906",
+      "family": "benefit",
+      "stratum": "stable",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID288#pesticides",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" pesticides",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 3,
+      "late": 3
+    },
+    {
+      "id": "changed-068",
+      "user": "906",
+      "family": "benefit",
+      "stratum": "changed",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID288#alcoholic beverages",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" alcoholic beverages",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 2,
+      "late": 5
+    },
+    {
+      "id": "stable-069",
+      "user": "1767",
+      "family": "benefit",
+      "stratum": "stable",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID288#pesticides",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" pesticides",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 4,
+      "late": 4
+    },
+    {
+      "id": "changed-070",
+      "user": "1767",
+      "family": "benefit",
+      "stratum": "changed",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID288#chemical plants",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" chemical plants",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 1,
+      "late": 4
+    },
+    {
+      "id": "stable-071",
+      "user": "1267",
+      "family": "benefit",
+      "stratum": "stable",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID288#chemical plants",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" chemical plants",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 0,
+      "late": 0
+    },
+    {
+      "id": "changed-072",
+      "user": "1267",
+      "family": "benefit",
+      "stratum": "changed",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID288#alcoholic beverages",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" alcoholic beverages",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 3,
+      "late": 6
+    },
+    {
+      "id": "stable-073",
+      "user": "495",
+      "family": "benefit",
+      "stratum": "stable",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID288#alcoholic beverages",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" alcoholic beverages",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 0,
+      "late": 0
+    },
+    {
+      "id": "changed-074",
+      "user": "495",
+      "family": "benefit",
+      "stratum": "changed",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID288#chemical plants",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" chemical plants",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 0,
+      "late": 4
+    },
+    {
+      "id": "stable-075",
+      "user": "529",
+      "family": "benefit",
+      "stratum": "stable",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID288#alcoholic beverages",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" alcoholic beverages",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 3,
+      "late": 3
+    },
+    {
+      "id": "changed-076",
+      "user": "529",
+      "family": "benefit",
+      "stratum": "changed",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID288#chemical plants",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" chemical plants",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 6,
+      "late": 4
+    },
+    {
+      "id": "stable-077",
+      "user": "1074",
+      "family": "benefit",
+      "stratum": "stable",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID288#alcoholic beverages",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" alcoholic beverages",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 4,
+      "late": 4
+    },
+    {
+      "id": "changed-078",
+      "user": "1074",
+      "family": "benefit",
+      "stratum": "changed",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID288#bicycles",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" bicycles",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 4,
+      "late": 2
+    },
+    {
+      "id": "stable-079",
+      "user": "250",
+      "family": "benefit",
+      "stratum": "stable",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID288#pesticides",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" pesticides",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 5,
+      "late": 5
+    },
+    {
+      "id": "changed-080",
+      "user": "250",
+      "family": "benefit",
+      "stratum": "changed",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID288#chemical plants",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" chemical plants",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 4,
+      "late": 1
+    },
+    {
+      "id": "stable-081",
+      "user": "1518",
+      "family": "benefit",
+      "stratum": "stable",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID288#alcoholic beverages",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" alcoholic beverages",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 1,
+      "late": 1
+    },
+    {
+      "id": "changed-082",
+      "user": "1518",
+      "family": "benefit",
+      "stratum": "changed",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID288#bicycles",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" bicycles",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 4,
+      "late": 2
+    },
+    {
+      "id": "stable-083",
+      "user": "282",
+      "family": "benefit",
+      "stratum": "stable",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID288#chemical plants",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" chemical plants",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 5,
+      "late": 5
+    },
+    {
+      "id": "changed-084",
+      "user": "282",
+      "family": "benefit",
+      "stratum": "changed",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID288#alcoholic beverages",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" alcoholic beverages",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 4,
+      "late": 1
+    },
+    {
+      "id": "stable-085",
+      "user": "219",
+      "family": "benefit",
+      "stratum": "stable",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID288#bicycles",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" bicycles",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 6,
+      "late": 6
+    },
+    {
+      "id": "changed-086",
+      "user": "219",
+      "family": "benefit",
+      "stratum": "changed",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID288#pesticides",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" pesticides",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 3,
+      "late": 1
+    },
+    {
+      "id": "stable-087",
+      "user": "165",
+      "family": "benefit",
+      "stratum": "stable",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID288#bicycles",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" bicycles",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 4,
+      "late": 4
+    },
+    {
+      "id": "changed-088",
+      "user": "165",
+      "family": "benefit",
+      "stratum": "changed",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID288#pesticides",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" pesticides",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 3,
+      "late": 1
+    },
+    {
+      "id": "stable-089",
+      "user": "361",
+      "family": "benefit",
+      "stratum": "stable",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID288#bicycles",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" bicycles",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 5,
+      "late": 5
+    },
+    {
+      "id": "changed-090",
+      "user": "361",
+      "family": "benefit",
+      "stratum": "changed",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID288#alcoholic beverages",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" alcoholic beverages",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 2,
+      "late": 0
+    },
+    {
+      "id": "stable-091",
+      "user": "1321",
+      "family": "benefit",
+      "stratum": "stable",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID288#pesticides",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" pesticides",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 4,
+      "late": 4
+    },
+    {
+      "id": "changed-092",
+      "user": "1321",
+      "family": "benefit",
+      "stratum": "changed",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID288#alcoholic beverages",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" alcoholic beverages",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 4,
+      "late": 2
+    },
+    {
+      "id": "stable-093",
+      "user": "1405",
+      "family": "benefit",
+      "stratum": "stable",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID288#pesticides",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" pesticides",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 1,
+      "late": 1
+    },
+    {
+      "id": "changed-094",
+      "user": "1405",
+      "family": "benefit",
+      "stratum": "changed",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID288#alcoholic beverages",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" alcoholic beverages",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 4,
+      "late": 1
+    },
+    {
+      "id": "stable-095",
+      "user": "1025",
+      "family": "benefit",
+      "stratum": "stable",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID288#bicycles",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" bicycles",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 5,
+      "late": 5
+    },
+    {
+      "id": "changed-096",
+      "user": "1025",
+      "family": "benefit",
+      "stratum": "changed",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID288#pesticides",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" pesticides",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 4,
+      "late": 2
+    },
+    {
+      "id": "stable-097",
+      "user": "1677",
+      "family": "benefit",
+      "stratum": "stable",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID288#bicycles",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" bicycles",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 6,
+      "late": 6
+    },
+    {
+      "id": "changed-098",
+      "user": "1677",
+      "family": "benefit",
+      "stratum": "changed",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID288#alcoholic beverages",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" alcoholic beverages",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 3,
+      "late": 0
+    },
+    {
+      "id": "stable-099",
+      "user": "492",
+      "family": "benefit",
+      "stratum": "stable",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID288#alcoholic beverages",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" alcoholic beverages",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 0,
+      "late": 0
+    },
+    {
+      "id": "changed-100",
+      "user": "492",
+      "family": "benefit",
+      "stratum": "changed",
+      "early_wave": 1,
+      "late_wave": 4,
+      "question": {
+        "qid": "QID288#chemical plants",
+        "name": "",
+        "text": "Please rate the following technology or products from \"not at all beneficial\" to \"extremely beneficial\" chemical plants",
+        "options": [
+          "not at all beneficial",
+          "low benefit",
+          "slightly beneficial",
+          "neutral",
+          "moderately beneficial",
+          "very beneficial",
+          "extremely beneficial"
+        ]
+      },
+      "early": 6,
+      "late": 4
+    }
+  ],
+  "chronology": "Wave 1 and Wave 4 risk/benefit matrix; both targets in same matrix. History must be reconstructed from per-wave sources, including waves 2 and 3; do not treat grouped Wave Split order as chronological."
+}

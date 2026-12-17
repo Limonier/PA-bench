@@ -5,6 +5,7 @@ import os
 import socket
 import threading
 import time
+from pathlib import Path
 from urllib.parse import urlsplit
 
 MODEL = 'Nex-N2.6-W8A8'
@@ -12,8 +13,28 @@ URL = 'https://8bjahbmodog5ce5kj99k8koqm9hcg9kc.openapi-sj.sii.edu.cn/v1'
 QWEN = 'Qwen3.8-27B'
 QWEN_URL = 'https://cqhbod8bjjjbcoakk8pmeebgkaq9akcq.openapi-sj.sii.edu.cn/v1'
 IDLE_SECONDS = int(os.getenv('MEGA150_IDLE_SECONDS','60'))
+HEARTBEAT = os.getenv('MEGA150_HEARTBEAT')
+_heartbeat_lock=threading.Lock()
+_last_heartbeat=0.0
 
-def ask(prompt, effort, model=MODEL):
+def token_heartbeat(model):
+    """At most one write each second across concurrent requests; no text/keys."""
+    global _last_heartbeat
+    if not HEARTBEAT:return
+    now=time.monotonic()
+    with _heartbeat_lock:
+        if now-_last_heartbeat<1:return
+        path=Path(HEARTBEAT)
+        temp=path.with_suffix('.tmp')
+        try:
+            temp.write_text(json.dumps(dict(timestamp=time.time(),model=model)),encoding='utf8')
+            temp.replace(path)
+            _last_heartbeat=now
+        except OSError:
+            # A transient monitor-file lock must never fail a model request.
+            pass
+
+def ask(prompt, effort, model=MODEL, messages=None):
     endpoint = urlsplit(QWEN_URL if model==QWEN else URL)
     conn = http.client.HTTPSConnection(endpoint.hostname, timeout=IDLE_SECONDS)
     stopped = threading.Event()
@@ -42,7 +63,7 @@ def ask(prompt, effort, model=MODEL):
         sock = conn.sock
         timing['connect_seconds']=time.monotonic()-start
         if timed_out.is_set():raise TimeoutError(f'no token for {IDLE_SECONDS} seconds')
-        body = dict(model=model, messages=[dict(role='user',content=prompt)], temperature=0,
+        body = dict(model=model, messages=messages if messages is not None else [dict(role='user',content=prompt)], temperature=0,
                     stream=True, stream_options={'include_usage':True},
                     chat_template_kwargs={'enable_thinking':effort=='medium'})
         if effort=='medium':body['reasoning_effort']='medium'
@@ -68,6 +89,7 @@ def ask(prompt, effort, model=MODEL):
                     if delta.get(field):
                         dest.append(delta[field])
                         last=time.monotonic()
+                        token_heartbeat(model)
                         timing.setdefault('first_token_seconds',last-start)
                         timing['last_token_seconds']=last-start
                 finish=choice.get('finish_reason') or finish
